@@ -1,0 +1,827 @@
+{
+  "source": "國家林產技術平臺",
+  "exportedAt": "2026-12-03T19:26:37.685Z",
+  "count": 41,
+  "woods": [
+    {
+      "id": "12",
+      "name": "相思樹",
+      "fullName": "相思樹",
+      "category": "闊葉樹",
+      "scientificName": "Acacia confusa",
+      "englishName": "Taiwan acacia",
+      "family": "含羞草科",
+      "referenceNames": "相思仔",
+      "origin": "臺灣",
+      "detailUrl": "https://www.cwcba-wqac.org.tw/forest-tech/index.php?action=wood-detail&id=12",
+      "specs": {
+        "弦向": "徑向",
+        "根據質量保留率進行之耐腐朽性分級": "I級：90-100%II級：76-89%III級：56-75%IV級：55%以下",
+        "單位換算": "1MPa ≒ 10.20 kgf/cm2；1N ≒ 0.10 kgf"
+      },
+      "notes": [
+        "加工特性與生物耐久性"
+      ]
+    },
+    {
+      "id": "69",
+      "name": "青楓",
+      "fullName": "青楓 (非CNS標準名稱)",
+      "category": "闊葉樹",
+      "scientificName": "Acer serrulatum Hayata",
+      "englishName": "Green Maple",
+      "family": "槭樹科",
+      "referenceNames": "",
+      "origin": "臺灣",
+      "detailUrl": "https://www.cwcba-wqac.org.tw/forest-tech/index.php?action=wood-detail&id=69",
+      "specs": {
+        "弦向": "徑向",
+        "根據質量保留率進行之耐腐朽性分級": "I級：90-100%II級：76-89%III級：56-75%IV級：55%以下",
+        "單位換算": "1MPa ≒ 10.20 kgf/cm2；1N ≒ 0.10 kgf"
+      },
+      "notes": [
+        "加工特性與生物耐久性"
+      ]
+    },
+    {
+      "id": "53",
+      "name": "茄苳",
+      "fullName": "茄苳",
+      "category": "闊葉樹",
+      "scientificName": "Bischofia javanica",
+      "englishName": "Autum maple; Bishop wood",
+      "family": "大戟科",
+      "referenceNames": "重陽木",
+      "origin": "臺灣",
+      "detailUrl": "https://www.cwcba-wqac.org.tw/forest-tech/index.php?action=wood-detail&id=53",
+      "specs": {
+        "弦向": "徑向",
+        "根據質量保留率進行之耐腐朽性分級": "I級：90-100%II級：76-89%III級：56-75%IV級：55%以下",
+        "單位換算": "1MPa ≒ 10.20 kgf/cm2；1N ≒ 0.10 kgf"
+      },
+      "notes": [
+        "加工特性與生物耐久性"
+      ]
+    },
+    {
+      "id": "3",
+      "name": "臺灣肖楠",
+      "fullName": "臺灣肖楠",
+      "category": "針葉樹",
+      "scientificName": "Calocedrus macrolepis var.formosana",
+      "englishName": "Taiwan incense cedar",
+      "family": "柏科",
+      "referenceNames": "黃肉仔",
+      "origin": "臺灣",
+      "detailUrl": "https://www.cwcba-wqac.org.tw/forest-tech/index.php?action=wood-detail&id=3",
+      "specs": {
+        "弦向": "徑向",
+        "根據質量保留率進行之耐腐朽性分級": "I級：90-100%II級：76-89%III級：56-75%IV級：55%以下",
+        "單位換算": "1MPa ≒ 10.20 kgf/cm2；1N ≒ 0.10 kgf"
+      },
+      "notes": [
+        "加工特性與生物耐久性"
+      ]
+    },
+    {
+      "id": "62",
+      "name": "鐵刀木",
+      "fullName": "鐵刀木",
+      "category": "闊葉樹",
+      "scientificName": "Cassia siamea",
+      "englishName": "Kassod tree",
+      "family": "蘇木科",
+      "referenceNames": "",
+      "origin": "臺灣",
+      "detailUrl": "https://www.cwcba-wqac.org.tw/forest-tech/index.php?action=wood-detail&id=62",
+      "specs": {
+        "弦向": "徑向",
+        "根據質量保留率進行之耐腐朽性分級": "I級：90-100%II級：76-89%III級：56-75%IV級：55%以下",
+        "單位換算": "1MPa ≒ 10.20 kgf/cm2；1N ≒ 0.10 kgf"
+      },
+      "notes": [
+        "加工特性與生物耐久性"
+      ]
+    },
+    {
+      "id": "81",
+      "name": "長尾尖櫧",
+      "fullName": "長尾尖櫧",
+      "category": "闊葉樹",
+      "scientificName": "Castanopsis carlesii",
+      "englishName": "Long-leaf chinkapin",
+      "family": "殼斗科",
+      "referenceNames": "長尾柯、椎木、長尾櫧、卡氏櫧",
+      "origin": "臺灣",
+      "detailUrl": "https://www.cwcba-wqac.org.tw/forest-tech/index.php?action=wood-detail&id=81",
+      "specs": {
+        "弦向": "徑向",
+        "根據質量保留率進行之耐腐朽性分級": "I級：90-100%II級：76-89%III級：56-75%IV級：55%以下",
+        "單位換算": "1MPa ≒ 10.20 kgf/cm2；1N ≒ 0.10 kgf"
+      },
+      "notes": [
+        "加工特性與生物耐久性"
+      ]
+    },
+    {
+      "id": "1",
+      "name": "紅檜",
+      "fullName": "紅檜",
+      "category": "針葉樹",
+      "scientificName": "Chamaecyparis formosensis",
+      "englishName": "Taiwan red cypress",
+      "family": "柏科",
+      "referenceNames": "薄皮",
+      "origin": "臺灣",
+      "detailUrl": "https://www.cwcba-wqac.org.tw/forest-tech/index.php?action=wood-detail&id=1",
+      "specs": {
+        "弦向": "徑向",
+        "根據質量保留率進行之耐腐朽性分級": "I級：90-100%II級：76-89%III級：56-75%IV級：55%以下",
+        "單位換算": "1MPa ≒ 10.20 kgf/cm2；1N ≒ 0.10 kgf"
+      },
+      "notes": [
+        "加工特性與生物耐久性"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "臺灣扁柏",
+      "fullName": "臺灣扁柏",
+      "category": "針葉樹",
+      "scientificName": "Chamaecyparis obtusa var. formosana",
+      "englishName": "Taiwan hinoki; False-cypress; Taiwan yellow cypress",
+      "family": "柏科",
+      "referenceNames": "厚殼、松蘿、黃檜",
+      "origin": "臺灣",
+      "detailUrl": "https://www.cwcba-wqac.org.tw/forest-tech/index.php?action=wood-detail&id=2",
+      "specs": {
+        "弦向": "徑向",
+        "根據質量保留率進行之耐腐朽性分級": "I級：90-100%II級：76-89%III級：56-75%IV級：55%以下",
+        "單位換算": "1MPa ≒ 10.20 kgf/cm2；1N ≒ 0.10 kgf"
+      },
+      "notes": [
+        "加工特性與生物耐久性"
+      ]
+    },
+    {
+      "id": "11",
+      "name": "樟樹",
+      "fullName": "樟樹",
+      "category": "闊葉樹",
+      "scientificName": "Cinnamomum camphora",
+      "englishName": "Camphor wood",
+      "family": "樟科",
+      "referenceNames": "本樟、芳樟、鳥樟",
+      "origin": "臺灣、中國大陸、日本",
+      "detailUrl": "https://www.cwcba-wqac.org.tw/forest-tech/index.php?action=wood-detail&id=11",
+      "specs": {
+        "弦向": "徑向",
+        "根據質量保留率進行之耐腐朽性分級": "I級：90-100%II級：76-89%III級：56-75%IV級：55%以下",
+        "單位換算": "1MPa ≒ 10.20 kgf/cm2；1N ≒ 0.10 kgf"
+      },
+      "notes": [
+        "加工特性與生物耐久性"
+      ]
+    },
+    {
+      "id": "10",
+      "name": "牛樟",
+      "fullName": "牛樟",
+      "category": "闊葉樹",
+      "scientificName": "Cinnamomum kanehirae",
+      "englishName": "Stout camphor wood",
+      "family": "樟科",
+      "referenceNames": "-",
+      "origin": "臺灣",
+      "detailUrl": "https://www.cwcba-wqac.org.tw/forest-tech/index.php?action=wood-detail&id=10",
+      "specs": {
+        "弦向": "徑向",
+        "根據質量保留率進行之耐腐朽性分級": "I級：90-100%II級：76-89%III級：56-75%IV級：55%以下",
+        "單位換算": "1MPa ≒ 10.20 kgf/cm2；1N ≒ 0.10 kgf"
+      },
+      "notes": [
+        "加工特性與生物耐久性"
+      ]
+    },
+    {
+      "id": "54",
+      "name": "冇樟",
+      "fullName": "冇樟",
+      "category": "針葉樹",
+      "scientificName": "Cinnamomum micranthum",
+      "englishName": "Soft stout camphorwood",
+      "family": "樟科",
+      "referenceNames": "",
+      "origin": "臺灣",
+      "detailUrl": "https://www.cwcba-wqac.org.tw/forest-tech/index.php?action=wood-detail&id=54",
+      "specs": {
+        "弦向": "徑向",
+        "根據質量保留率進行之耐腐朽性分級": "I級：90-100%II級：76-89%III級：56-75%IV級：55%以下",
+        "單位換算": "1MPa ≒ 10.20 kgf/cm2；1N ≒ 0.10 kgf"
+      },
+      "notes": [
+        "加工特性與生物耐久性"
+      ]
+    },
+    {
+      "id": "6",
+      "name": "柳杉",
+      "fullName": "柳杉",
+      "category": "針葉樹",
+      "scientificName": "Cryptomeria japonica",
+      "englishName": "Japanese cedar",
+      "family": "杉科",
+      "referenceNames": "吉野杉、日本杉、日本柳杉",
+      "origin": "臺灣",
+      "detailUrl": "https://www.cwcba-wqac.org.tw/forest-tech/index.php?action=wood-detail&id=6",
+      "specs": {
+        "弦向": "徑向",
+        "根據質量保留率進行之耐腐朽性分級": "I級：90-100%II級：76-89%III級：56-75%IV級：55%以下",
+        "單位換算": "1MPa ≒ 10.20 kgf/cm2；1N ≒ 0.10 kgf"
+      },
+      "notes": [
+        "加工特性與生物耐久性"
+      ]
+    },
+    {
+      "id": "4",
+      "name": "巒大杉",
+      "fullName": "巒大杉",
+      "category": "針葉樹",
+      "scientificName": "Cunninghamia konishii",
+      "englishName": "Luanta fir",
+      "family": "杉科",
+      "referenceNames": "香杉、大點雨",
+      "origin": "臺灣",
+      "detailUrl": "https://www.cwcba-wqac.org.tw/forest-tech/index.php?action=wood-detail&id=4",
+      "specs": {
+        "弦向": "徑向",
+        "根據質量保留率進行之耐腐朽性分級": "I級：90-100%II級：76-89%III級：56-75%IV級：55%以下",
+        "單位換算": "1MPa ≒ 10.20 kgf/cm2；1N ≒ 0.10 kgf"
+      },
+      "notes": [
+        "加工特性與生物耐久性"
+      ]
+    },
+    {
+      "id": "7",
+      "name": "杉木",
+      "fullName": "杉木",
+      "category": "針葉樹",
+      "scientificName": "Cunninghamia lanceolata",
+      "englishName": "China fir",
+      "family": "杉科",
+      "referenceNames": "沙木、福州杉、廣葉杉",
+      "origin": "臺灣、中國大陸",
+      "detailUrl": "https://www.cwcba-wqac.org.tw/forest-tech/index.php?action=wood-detail&id=7",
+      "specs": {
+        "弦向": "徑向",
+        "根據質量保留率進行之耐腐朽性分級": "I級：90-100%II級：76-89%III級：56-75%IV級：55%以下",
+        "單位換算": "1MPa ≒ 10.20 kgf/cm2；1N ≒ 0.10 kgf"
+      },
+      "notes": [
+        "加工特性與生物耐久性"
+      ]
+    },
+    {
+      "id": "76",
+      "name": "青剛櫟",
+      "fullName": "青剛櫟",
+      "category": "闊葉樹",
+      "scientificName": "Cyclobalanopsis glauca",
+      "englishName": "Blue Japanese Oak",
+      "family": "殼斗科",
+      "referenceNames": "白校櫕",
+      "origin": "臺灣",
+      "detailUrl": "https://www.cwcba-wqac.org.tw/forest-tech/index.php?action=wood-detail&id=76",
+      "specs": {
+        "弦向": "徑向",
+        "根據質量保留率進行之耐腐朽性分級": "I級：90-100%II級：76-89%III級：56-75%IV級：55%以下",
+        "單位換算": "1MPa ≒ 10.20 kgf/cm2；1N ≒ 0.10 kgf"
+      },
+      "notes": [
+        "加工特性與生物耐久性"
+      ]
+    },
+    {
+      "id": "59",
+      "name": "赤皮類",
+      "fullName": "赤皮類",
+      "category": "闊葉樹",
+      "scientificName": "Cyclobalanopsis spp.",
+      "englishName": "Long-nut oak; Mori red oak; Red bark oak",
+      "family": "殼斗科",
+      "referenceNames": "石櫧、錐果櫟、稠子、森氏櫟、赤柯、紅校欑",
+      "origin": "臺灣",
+      "detailUrl": "https://www.cwcba-wqac.org.tw/forest-tech/index.php?action=wood-detail&id=59",
+      "specs": {
+        "弦向": "徑向",
+        "根據質量保留率進行之耐腐朽性分級": "I級：90-100%II級：76-89%III級：56-75%IV級：55%以下",
+        "單位換算": "1MPa ≒ 10.20 kgf/cm2；1N ≒ 0.10 kgf"
+      },
+      "notes": [
+        "加工特性與生物耐久性"
+      ]
+    },
+    {
+      "id": "63",
+      "name": "毛柿",
+      "fullName": "毛柿",
+      "category": "闊葉樹",
+      "scientificName": "Diospyros philippensis; D. discolor",
+      "englishName": "Taiwan ebony",
+      "family": "柿樹科",
+      "referenceNames": "黑檀",
+      "origin": "臺灣",
+      "detailUrl": "https://www.cwcba-wqac.org.tw/forest-tech/index.php?action=wood-detail&id=63",
+      "specs": {
+        "弦向": "徑向",
+        "根據質量保留率進行之耐腐朽性分級": "I級：90-100%II級：76-89%III級：56-75%IV級：55%以下",
+        "單位換算": "1MPa ≒ 10.20 kgf/cm2；1N ≒ 0.10 kgf"
+      },
+      "notes": [
+        "加工特性與生物耐久性"
+      ]
+    },
+    {
+      "id": "78",
+      "name": "杜英",
+      "fullName": "杜英",
+      "category": "闊葉樹",
+      "scientificName": "Elaeocarpus sylvestris",
+      "englishName": "Common Elaeocarpus",
+      "family": "杜英科",
+      "referenceNames": "山杜英",
+      "origin": "臺灣",
+      "detailUrl": "https://www.cwcba-wqac.org.tw/forest-tech/index.php?action=wood-detail&id=78",
+      "specs": {
+        "弦向": "徑向",
+        "根據質量保留率進行之耐腐朽性分級": "I級：90-100%II級：76-89%III級：56-75%IV級：55%以下",
+        "單位換算": "1MPa ≒ 10.20 kgf/cm2；1N ≒ 0.10 kgf"
+      },
+      "notes": [
+        "加工特性與生物耐久性"
+      ]
+    },
+    {
+      "id": "13",
+      "name": "光蠟樹",
+      "fullName": "光蠟樹",
+      "category": "闊葉樹",
+      "scientificName": "Fraxinus griffithii",
+      "englishName": "Formosan ash",
+      "family": "木犀科",
+      "referenceNames": "白雞油、臺灣白蠟樹",
+      "origin": "臺灣",
+      "detailUrl": "https://www.cwcba-wqac.org.tw/forest-tech/index.php?action=wood-detail&id=13",
+      "specs": {
+        "弦向": "徑向",
+        "根據質量保留率進行之耐腐朽性分級": "I級：90-100%II級：76-89%III級：56-75%IV級：55%以下",
+        "單位換算": "1MPa ≒ 10.20 kgf/cm2；1N ≒ 0.10 kgf"
+      },
+      "notes": [
+        "加工特性與生物耐久性"
+      ]
+    },
+    {
+      "id": "79",
+      "name": "楓香",
+      "fullName": "楓香",
+      "category": "闊葉樹",
+      "scientificName": "Liquidambar formosana",
+      "englishName": "Formosan sweet gum",
+      "family": "金縷梅科",
+      "referenceNames": "楓仔樹；楓木；楓樹",
+      "origin": "臺灣、中國大陸",
+      "detailUrl": "https://www.cwcba-wqac.org.tw/forest-tech/index.php?action=wood-detail&id=79",
+      "specs": {
+        "弦向": "徑向",
+        "根據質量保留率進行之耐腐朽性分級": "I級：90-100%II級：76-89%III級：56-75%IV級：55%以下",
+        "單位換算": "1MPa ≒ 10.20 kgf/cm2；1N ≒ 0.10 kgf"
+      },
+      "notes": [
+        "加工特性與生物耐久性"
+      ]
+    },
+    {
+      "id": "35",
+      "name": "楝樹",
+      "fullName": "楝樹",
+      "category": "闊葉樹",
+      "scientificName": "Melia azedarach",
+      "englishName": "China berry tree",
+      "family": "楝科",
+      "referenceNames": "苦楝、苦苓",
+      "origin": "臺灣、中國大陸、南洋、日本",
+      "detailUrl": "https://www.cwcba-wqac.org.tw/forest-tech/index.php?action=wood-detail&id=35",
+      "specs": {
+        "弦向": "徑向",
+        "根據質量保留率進行之耐腐朽性分級": "I級：90-100%II級：76-89%III級：56-75%IV級：55%以下",
+        "單位換算": "1MPa ≒ 10.20 kgf/cm2；1N ≒ 0.10 kgf"
+      },
+      "notes": [
+        "加工特性與生物耐久性"
+      ]
+    },
+    {
+      "id": "9",
+      "name": "烏心石",
+      "fullName": "烏心石",
+      "category": "闊葉樹",
+      "scientificName": "Michelia compressa",
+      "englishName": "Formosan michelia",
+      "family": "木蘭科",
+      "referenceNames": "-",
+      "origin": "臺灣",
+      "detailUrl": "https://www.cwcba-wqac.org.tw/forest-tech/index.php?action=wood-detail&id=9",
+      "specs": {
+        "弦向": "徑向",
+        "根據質量保留率進行之耐腐朽性分級": "I級：90-100%II級：76-89%III級：56-75%IV級：55%以下",
+        "單位換算": "1MPa ≒ 10.20 kgf/cm2；1N ≒ 0.10 kgf"
+      },
+      "notes": [
+        "加工特性與生物耐久性"
+      ]
+    },
+    {
+      "id": "15",
+      "name": "臺灣泡桐",
+      "fullName": "臺灣泡桐",
+      "category": "闊葉樹",
+      "scientificName": "Paulownia taiwaniana",
+      "englishName": "Taiwan paulownia",
+      "family": "玄參科",
+      "referenceNames": "梧桐",
+      "origin": "臺灣",
+      "detailUrl": "https://www.cwcba-wqac.org.tw/forest-tech/index.php?action=wood-detail&id=15",
+      "specs": {
+        "弦向": "徑向",
+        "根據質量保留率進行之耐腐朽性分級": "I級：90-100%II級：76-89%III級：56-75%IV級：55%以下",
+        "單位換算": "1MPa ≒ 10.20 kgf/cm2；1N ≒ 0.10 kgf"
+      },
+      "notes": [
+        "加工特性與生物耐久性"
+      ]
+    },
+    {
+      "id": "49",
+      "name": "臺灣五葉松",
+      "fullName": "臺灣五葉松",
+      "category": "針葉樹",
+      "scientificName": "Pinus morrisonicola",
+      "englishName": "Taiwan short-leaf pine",
+      "family": "松科",
+      "referenceNames": "山松柏",
+      "origin": "臺灣",
+      "detailUrl": "https://www.cwcba-wqac.org.tw/forest-tech/index.php?action=wood-detail&id=49",
+      "specs": {
+        "弦向": "徑向",
+        "根據質量保留率進行之耐腐朽性分級": "I級：90-100%II級：76-89%III級：56-75%IV級：55%以下",
+        "單位換算": "1MPa ≒ 10.20 kgf/cm2；1N ≒ 0.10 kgf"
+      },
+      "notes": [
+        "加工特性與生物耐久性"
+      ]
+    },
+    {
+      "id": "34",
+      "name": "臺灣二葉松",
+      "fullName": "臺灣二葉松",
+      "category": "針葉樹",
+      "scientificName": "Pinus taiwanensis",
+      "englishName": "Taiwan red pine",
+      "family": "松科",
+      "referenceNames": "松柏",
+      "origin": "臺灣",
+      "detailUrl": "https://www.cwcba-wqac.org.tw/forest-tech/index.php?action=wood-detail&id=34",
+      "specs": {
+        "弦向": "徑向",
+        "根據質量保留率進行之耐腐朽性分級": "I級：90-100%II級：76-89%III級：56-75%IV級：55%以下",
+        "單位換算": "1MPa ≒ 10.20 kgf/cm2；1N ≒ 0.10 kgf"
+      },
+      "notes": [
+        "加工特性與生物耐久性"
+      ]
+    },
+    {
+      "id": "64",
+      "name": "黃連木",
+      "fullName": "黃連木",
+      "category": "闊葉樹",
+      "scientificName": "Pistacia chinensis",
+      "englishName": "Chinese pistache",
+      "family": "漆樹科",
+      "referenceNames": "爛心木；黃連樹；鐵樹；楷樹",
+      "origin": "臺灣、中國大陸",
+      "detailUrl": "https://www.cwcba-wqac.org.tw/forest-tech/index.php?action=wood-detail&id=64",
+      "specs": {
+        "弦向": "徑向",
+        "根據質量保留率進行之耐腐朽性分級": "I級：90-100%II級：76-89%III級：56-75%IV級：55%以下",
+        "單位換算": "1MPa ≒ 10.20 kgf/cm2；1N ≒ 0.10 kgf"
+      },
+      "notes": [
+        "加工特性與生物耐久性"
+      ]
+    },
+    {
+      "id": "67",
+      "name": "印度紫檀",
+      "fullName": "印度紫檀",
+      "category": "闊葉樹",
+      "scientificName": "Pterocarpus indicus",
+      "englishName": "Burmese rosewood;Padauk",
+      "family": "蝶形花科",
+      "referenceNames": "花梨木",
+      "origin": "臺灣",
+      "detailUrl": "https://www.cwcba-wqac.org.tw/forest-tech/index.php?action=wood-detail&id=67",
+      "specs": {
+        "弦向": "徑向",
+        "根據質量保留率進行之耐腐朽性分級": "I級：90-100%II級：76-89%III級：56-75%IV級：55%以下",
+        "單位換算": "1MPa ≒ 10.20 kgf/cm2；1N ≒ 0.10 kgf"
+      },
+      "notes": [
+        "加工特性與生物耐久性"
+      ]
+    },
+    {
+      "id": "65",
+      "name": "無患子",
+      "fullName": "無患子",
+      "category": "闊葉樹",
+      "scientificName": "Sapindus mukorossi",
+      "englishName": "Soap nut tree",
+      "family": "無患子科",
+      "referenceNames": "黃目子",
+      "origin": "臺灣",
+      "detailUrl": "https://www.cwcba-wqac.org.tw/forest-tech/index.php?action=wood-detail&id=65",
+      "specs": {
+        "弦向": "徑向",
+        "根據質量保留率進行之耐腐朽性分級": "I級：90-100%II級：76-89%III級：56-75%IV級：55%以下",
+        "單位換算": "1MPa ≒ 10.20 kgf/cm2；1N ≒ 0.10 kgf"
+      },
+      "notes": [
+        "加工特性與生物耐久性"
+      ]
+    },
+    {
+      "id": "58",
+      "name": "臺灣檫樹",
+      "fullName": "臺灣檫樹",
+      "category": "闊葉樹",
+      "scientificName": "Sassafras randaiense",
+      "englishName": "Taiwan sassafras",
+      "family": "樟科",
+      "referenceNames": "",
+      "origin": "臺灣",
+      "detailUrl": "https://www.cwcba-wqac.org.tw/forest-tech/index.php?action=wood-detail&id=58",
+      "specs": {
+        "弦向": "徑向",
+        "根據質量保留率進行之耐腐朽性分級": "I級：90-100%II級：76-89%III級：56-75%IV級：55%以下",
+        "單位換算": "1MPa ≒ 10.20 kgf/cm2；1N ≒ 0.10 kgf"
+      },
+      "notes": [
+        "加工特性與生物耐久性"
+      ]
+    },
+    {
+      "id": "14",
+      "name": "大葉桃花心木",
+      "fullName": "大葉桃花心木",
+      "category": "闊葉樹",
+      "scientificName": "Swietenia macrophylla",
+      "englishName": "Honduras mahogany",
+      "family": "楝科",
+      "referenceNames": "-",
+      "origin": "臺灣、中南美",
+      "detailUrl": "https://www.cwcba-wqac.org.tw/forest-tech/index.php?action=wood-detail&id=14",
+      "specs": {
+        "弦向": "徑向",
+        "根據質量保留率進行之耐腐朽性分級": "I級：90-100%II級：76-89%III級：56-75%IV級：55%以下",
+        "單位換算": "1MPa ≒ 10.20 kgf/cm2；1N ≒ 0.10 kgf"
+      },
+      "notes": [
+        "加工特性與生物耐久性"
+      ]
+    },
+    {
+      "id": "66",
+      "name": "小葉桃花心木",
+      "fullName": "小葉桃花心木",
+      "category": "闊葉樹",
+      "scientificName": "Swietenia mahagoni",
+      "englishName": "Genuine mahogany",
+      "family": "楝科",
+      "referenceNames": "-",
+      "origin": "臺灣、中南美",
+      "detailUrl": "https://www.cwcba-wqac.org.tw/forest-tech/index.php?action=wood-detail&id=66",
+      "specs": {
+        "弦向": "徑向",
+        "根據質量保留率進行之耐腐朽性分級": "I級：90-100%II級：76-89%III級：56-75%IV級：55%以下",
+        "單位換算": "1MPa ≒ 10.20 kgf/cm2；1N ≒ 0.10 kgf"
+      },
+      "notes": [
+        "加工特性與生物耐久性"
+      ]
+    },
+    {
+      "id": "5",
+      "name": "臺灣杉",
+      "fullName": "臺灣杉",
+      "category": "針葉樹",
+      "scientificName": "Taiwania cryptomerioides",
+      "englishName": "Taiwania",
+      "family": "杉科",
+      "referenceNames": "亞杉",
+      "origin": "臺灣",
+      "detailUrl": "https://www.cwcba-wqac.org.tw/forest-tech/index.php?action=wood-detail&id=5",
+      "specs": {
+        "弦向": "徑向",
+        "根據質量保留率進行之耐腐朽性分級": "I級：90-100%II級：76-89%III級：56-75%IV級：55%以下",
+        "單位換算": "1MPa ≒ 10.20 kgf/cm2；1N ≒ 0.10 kgf"
+      },
+      "notes": [
+        "加工特性與生物耐久性"
+      ]
+    },
+    {
+      "id": "71",
+      "name": "南洋紅豆杉",
+      "fullName": "南洋紅豆杉",
+      "category": "針葉樹",
+      "scientificName": "Taxus sumatrana (T. mairei)",
+      "englishName": "Taiwan yew",
+      "family": "紅豆杉科",
+      "referenceNames": "紫杉、臺灣紅豆杉",
+      "origin": "臺灣",
+      "detailUrl": "https://www.cwcba-wqac.org.tw/forest-tech/index.php?action=wood-detail&id=71",
+      "specs": {
+        "弦向": "徑向",
+        "根據質量保留率進行之耐腐朽性分級": "I級：90-100%II級：76-89%III級：56-75%IV級：55%以下",
+        "單位換算": "1MPa ≒ 10.20 kgf/cm2；1N ≒ 0.10 kgf"
+      },
+      "notes": [
+        "加工特性與生物耐久性"
+      ]
+    },
+    {
+      "id": "16",
+      "name": "柚木",
+      "fullName": "柚木",
+      "category": "闊葉樹",
+      "scientificName": "Tectona grandis",
+      "englishName": "Teak",
+      "family": "馬鞭草科",
+      "referenceNames": "麻栗",
+      "origin": "臺灣、南洋",
+      "detailUrl": "https://www.cwcba-wqac.org.tw/forest-tech/index.php?action=wood-detail&id=16",
+      "specs": {
+        "弦向": "徑向",
+        "根據質量保留率進行之耐腐朽性分級": "I級：90-100%II級：76-89%III級：56-75%IV級：55%以下",
+        "單位換算": "1MPa ≒ 10.20 kgf/cm2；1N ≒ 0.10 kgf"
+      },
+      "notes": [
+        "加工特性與生物耐久性"
+      ]
+    },
+    {
+      "id": "61",
+      "name": "山黃麻",
+      "fullName": "山黃麻",
+      "category": "闊葉樹",
+      "scientificName": "Trema orientalis",
+      "englishName": "India charcoal trema",
+      "family": "榆科",
+      "referenceNames": "山油麻",
+      "origin": "臺灣",
+      "detailUrl": "https://www.cwcba-wqac.org.tw/forest-tech/index.php?action=wood-detail&id=61",
+      "specs": {
+        "弦向": "徑向",
+        "根據質量保留率進行之耐腐朽性分級": "I級：90-100%II級：76-89%III級：56-75%IV級：55%以下",
+        "單位換算": "1MPa ≒ 10.20 kgf/cm2；1N ≒ 0.10 kgf"
+      },
+      "notes": [
+        "加工特性與生物耐久性"
+      ]
+    },
+    {
+      "id": "36",
+      "name": "臺灣鐵杉",
+      "fullName": "臺灣鐵杉",
+      "category": "針葉樹",
+      "scientificName": "Tsuga chinensis",
+      "englishName": "Chinese hemlock",
+      "family": "松科",
+      "referenceNames": "-",
+      "origin": "臺灣",
+      "detailUrl": "https://www.cwcba-wqac.org.tw/forest-tech/index.php?action=wood-detail&id=36",
+      "specs": {
+        "弦向": "徑向",
+        "根據質量保留率進行之耐腐朽性分級": "I級：90-100%II級：76-89%III級：56-75%IV級：55%以下",
+        "單位換算": "1MPa ≒ 10.20 kgf/cm2；1N ≒ 0.10 kgf"
+      },
+      "notes": [
+        "加工特性與生物耐久性"
+      ]
+    },
+    {
+      "id": "70",
+      "name": "榔榆",
+      "fullName": "榔榆 (非CNS標準名稱)",
+      "category": "闊葉樹",
+      "scientificName": "Ulmus parvifolia",
+      "englishName": "Ulmus parvifolia Jacq.",
+      "family": "榆科",
+      "referenceNames": "紅雞油",
+      "origin": "臺灣",
+      "detailUrl": "https://www.cwcba-wqac.org.tw/forest-tech/index.php?action=wood-detail&id=70",
+      "specs": {
+        "弦向": "徑向",
+        "根據質量保留率進行之耐腐朽性分級": "I級：90-100%II級：76-89%III級：56-75%IV級：55%以下",
+        "單位換算": "1MPa ≒ 10.20 kgf/cm2；1N ≒ 0.10 kgf"
+      },
+      "notes": [
+        "加工特性與生物耐久性"
+      ]
+    },
+    {
+      "id": "8",
+      "name": "櫸木",
+      "fullName": "櫸木",
+      "category": "闊葉樹",
+      "scientificName": "Zelkova serrata",
+      "englishName": "Taiwan zelkova",
+      "family": "榆科",
+      "referenceNames": "雞油、臺灣櫸、櫸",
+      "origin": "臺灣、日本",
+      "detailUrl": "https://www.cwcba-wqac.org.tw/forest-tech/index.php?action=wood-detail&id=8",
+      "specs": {
+        "弦向": "徑向",
+        "根據質量保留率進行之耐腐朽性分級": "I級：90-100%II級：76-89%III級：56-75%IV級：55%以下",
+        "單位換算": "1MPa ≒ 10.20 kgf/cm2；1N ≒ 0.10 kgf"
+      },
+      "notes": [
+        "加工特性與生物耐久性"
+      ]
+    },
+    {
+      "id": "57",
+      "name": "楠木類",
+      "fullName": "楠木類",
+      "category": "闊葉樹",
+      "scientificName": "Machilus spp.",
+      "englishName": "Nanmu",
+      "family": "樟科",
+      "referenceNames": "細葉楠、臭 屎楠、日本 楨楠、假長 葉楠、紅 楠、豬腳 楠、香楠、 瑞芳楠、大 葉楠",
+      "origin": "臺灣",
+      "detailUrl": "https://www.cwcba-wqac.org.tw/forest-tech/index.php?action=wood-detail&id=57",
+      "specs": {
+        "弦向": "徑向",
+        "根據質量保留率進行之耐腐朽性分級": "I級：90-100%II級：76-89%III級：56-75%IV級：55%以下",
+        "單位換算": "1MPa ≒ 10.20 kgf/cm2；1N ≒ 0.10 kgf"
+      },
+      "notes": [
+        "加工特性與生物耐久性"
+      ]
+    },
+    {
+      "id": "56",
+      "name": "楠木類",
+      "fullName": "楠木類",
+      "category": "闊葉樹",
+      "scientificName": "Machilus spp.",
+      "englishName": "Nanmu",
+      "family": "樟科",
+      "referenceNames": "細葉楠、臭 屎楠、日本 楨楠、假長 葉楠、紅 楠、豬腳 楠、香楠、 瑞芳楠、大 葉楠",
+      "origin": "臺灣",
+      "detailUrl": "https://www.cwcba-wqac.org.tw/forest-tech/index.php?action=wood-detail&id=56",
+      "specs": {
+        "弦向": "徑向",
+        "根據質量保留率進行之耐腐朽性分級": "I級：90-100%II級：76-89%III級：56-75%IV級：55%以下",
+        "單位換算": "1MPa ≒ 10.20 kgf/cm2；1N ≒ 0.10 kgf"
+      },
+      "notes": [
+        "加工特性與生物耐久性"
+      ]
+    },
+    {
+      "id": "55",
+      "name": "楠木類",
+      "fullName": "楠木類",
+      "category": "闊葉樹",
+      "scientificName": "Machilus spp.",
+      "englishName": "Nanmu",
+      "family": "樟科",
+      "referenceNames": "細葉楠、臭 屎楠、日本 楨楠、假長 葉楠、紅 楠、豬腳 楠、香楠、 瑞芳楠、大 葉楠",
+      "origin": "臺灣",
+      "detailUrl": "https://www.cwcba-wqac.org.tw/forest-tech/index.php?action=wood-detail&id=55",
+      "specs": {
+        "弦向": "徑向",
+        "根據質量保留率進行之耐腐朽性分級": "I級：90-100%II級：76-89%III級：56-75%IV級：55%以下",
+        "單位換算": "1MPa ≒ 10.20 kgf/cm2；1N ≒ 0.10 kgf"
+      },
+      "notes": [
+        "加工特性與生物耐久性"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "taiwan-domestic-timber-atlas",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "scan": "node scripts/generate-manifest.mjs",
+    "predev": "node scripts/generate-manifest.mjs",
+    "dev": "vite",
+    "prebuild": "node scripts/generate-manifest.mjs",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.4",
+    "@vitejs/plugin-react": "^4.4.1",
+    "tailwindcss": "^4.1.4",
+    "vite": "^6.3.2"
+  }
+}

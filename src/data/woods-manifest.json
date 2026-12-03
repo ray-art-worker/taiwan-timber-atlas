@@ -1,0 +1,1415 @@
+{
+  "generatedAt": "2026-12-03T21:25:03.477Z",
+  "galleryRoot": "./國家林產技術平臺_國產材全附圖圖庫",
+  "totalSpecies": 35,
+  "totalImages": 151,
+  "woods": [
+    {
+      "id": "wood-54",
+      "name": "冇樟",
+      "category": "針葉樹",
+      "coverImage": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E5%86%87%E6%A8%9F/01_%E5%86%87%E6%A8%9F.jpg",
+      "coverRelativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/冇樟/01_冇樟.jpg",
+      "imageCount": 4,
+      "images": [
+        {
+          "index": 1,
+          "filename": "01_冇樟.jpg",
+          "label": "#01 冇樟",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/冇樟/01_冇樟.jpg",
+          "url": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E5%86%87%E6%A8%9F/01_%E5%86%87%E6%A8%9F.jpg"
+        },
+        {
+          "index": 2,
+          "filename": "02_冇樟.jpg",
+          "label": "#02 冇樟",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/冇樟/02_冇樟.jpg",
+          "url": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E5%86%87%E6%A8%9F/02_%E5%86%87%E6%A8%9F.jpg"
+        },
+        {
+          "index": 3,
+          "filename": "03_冇樟.jpg",
+          "label": "#03 冇樟",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/冇樟/03_冇樟.jpg",
+          "url": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E5%86%87%E6%A8%9F/03_%E5%86%87%E6%A8%9F.jpg"
+        },
+        {
+          "index": 4,
+          "filename": "04_冇樟.jpg",
+          "label": "#04 冇樟",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/冇樟/04_冇樟.jpg",
+          "url": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E5%86%87%E6%A8%9F/04_%E5%86%87%E6%A8%9F.jpg"
+        }
+      ]
+    },
+    {
+      "id": "wood-7",
+      "name": "杉木",
+      "category": "針葉樹",
+      "coverImage": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E6%9D%89%E6%9C%A8/01_%E6%9D%89%E6%9C%A8.jpg",
+      "coverRelativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/杉木/01_杉木.jpg",
+      "imageCount": 3,
+      "images": [
+        {
+          "index": 1,
+          "filename": "01_杉木.jpg",
+          "label": "#01 杉木",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/杉木/01_杉木.jpg",
+          "url": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E6%9D%89%E6%9C%A8/01_%E6%9D%89%E6%9C%A8.jpg"
+        },
+        {
+          "index": 2,
+          "filename": "02_杉木.jpg",
+          "label": "#02 杉木",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/杉木/02_杉木.jpg",
+          "url": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E6%9D%89%E6%9C%A8/02_%E6%9D%89%E6%9C%A8.jpg"
+        },
+        {
+          "index": 3,
+          "filename": "03_杉木.jpg",
+          "label": "#03 杉木",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/杉木/03_杉木.jpg",
+          "url": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E6%9D%89%E6%9C%A8/03_%E6%9D%89%E6%9C%A8.jpg"
+        }
+      ]
+    },
+    {
+      "id": "wood-71",
+      "name": "南洋紅豆杉",
+      "category": "針葉樹",
+      "coverImage": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E5%8D%97%E6%B4%8B%E7%B4%85%E8%B1%86%E6%9D%89/01_%E5%8D%97%E6%B4%8B%E7%B4%85%E8%B1%86%E6%9D%89.jpg",
+      "coverRelativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/南洋紅豆杉/01_南洋紅豆杉.jpg",
+      "imageCount": 7,
+      "images": [
+        {
+          "index": 1,
+          "filename": "01_南洋紅豆杉.jpg",
+          "label": "#01 南洋紅豆杉",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/南洋紅豆杉/01_南洋紅豆杉.jpg",
+          "url": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E5%8D%97%E6%B4%8B%E7%B4%85%E8%B1%86%E6%9D%89/01_%E5%8D%97%E6%B4%8B%E7%B4%85%E8%B1%86%E6%9D%89.jpg"
+        },
+        {
+          "index": 2,
+          "filename": "02_南洋紅豆杉.jpg",
+          "label": "#02 南洋紅豆杉",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/南洋紅豆杉/02_南洋紅豆杉.jpg",
+          "url": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E5%8D%97%E6%B4%8B%E7%B4%85%E8%B1%86%E6%9D%89/02_%E5%8D%97%E6%B4%8B%E7%B4%85%E8%B1%86%E6%9D%89.jpg"
+        },
+        {
+          "index": 3,
+          "filename": "03_南洋紅豆杉.jpg",
+          "label": "#03 南洋紅豆杉",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/南洋紅豆杉/03_南洋紅豆杉.jpg",
+          "url": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E5%8D%97%E6%B4%8B%E7%B4%85%E8%B1%86%E6%9D%89/03_%E5%8D%97%E6%B4%8B%E7%B4%85%E8%B1%86%E6%9D%89.jpg"
+        },
+        {
+          "index": 4,
+          "filename": "04_南洋紅豆杉.jpg",
+          "label": "#04 南洋紅豆杉",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/南洋紅豆杉/04_南洋紅豆杉.jpg",
+          "url": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E5%8D%97%E6%B4%8B%E7%B4%85%E8%B1%86%E6%9D%89/04_%E5%8D%97%E6%B4%8B%E7%B4%85%E8%B1%86%E6%9D%89.jpg"
+        },
+        {
+          "index": 5,
+          "filename": "05_南洋紅豆杉.jpg",
+          "label": "#05 南洋紅豆杉",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/南洋紅豆杉/05_南洋紅豆杉.jpg",
+          "url": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E5%8D%97%E6%B4%8B%E7%B4%85%E8%B1%86%E6%9D%89/05_%E5%8D%97%E6%B4%8B%E7%B4%85%E8%B1%86%E6%9D%89.jpg"
+        },
+        {
+          "index": 6,
+          "filename": "06_南洋紅豆杉.jpg",
+          "label": "#06 南洋紅豆杉",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/南洋紅豆杉/06_南洋紅豆杉.jpg",
+          "url": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E5%8D%97%E6%B4%8B%E7%B4%85%E8%B1%86%E6%9D%89/06_%E5%8D%97%E6%B4%8B%E7%B4%85%E8%B1%86%E6%9D%89.jpg"
+        },
+        {
+          "index": 7,
+          "filename": "07_南洋紅豆杉.jpg",
+          "label": "#07 南洋紅豆杉",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/南洋紅豆杉/07_南洋紅豆杉.jpg",
+          "url": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E5%8D%97%E6%B4%8B%E7%B4%85%E8%B1%86%E6%9D%89/07_%E5%8D%97%E6%B4%8B%E7%B4%85%E8%B1%86%E6%9D%89.jpg"
+        }
+      ]
+    },
+    {
+      "id": "wood-6",
+      "name": "柳杉",
+      "category": "針葉樹",
+      "coverImage": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E6%9F%B3%E6%9D%89/01_%E6%9F%B3%E6%9D%89.jpg",
+      "coverRelativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/柳杉/01_柳杉.jpg",
+      "imageCount": 4,
+      "images": [
+        {
+          "index": 1,
+          "filename": "01_柳杉.jpg",
+          "label": "#01 柳杉",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/柳杉/01_柳杉.jpg",
+          "url": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E6%9F%B3%E6%9D%89/01_%E6%9F%B3%E6%9D%89.jpg"
+        },
+        {
+          "index": 2,
+          "filename": "02_柳杉.jpg",
+          "label": "#02 柳杉",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/柳杉/02_柳杉.jpg",
+          "url": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E6%9F%B3%E6%9D%89/02_%E6%9F%B3%E6%9D%89.jpg"
+        },
+        {
+          "index": 3,
+          "filename": "03_柳杉.jpg",
+          "label": "#03 柳杉",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/柳杉/03_柳杉.jpg",
+          "url": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E6%9F%B3%E6%9D%89/03_%E6%9F%B3%E6%9D%89.jpg"
+        },
+        {
+          "index": 4,
+          "filename": "04_柳杉.jpg",
+          "label": "#04 柳杉",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/柳杉/04_柳杉.jpg",
+          "url": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E6%9F%B3%E6%9D%89/04_%E6%9F%B3%E6%9D%89.jpg"
+        }
+      ]
+    },
+    {
+      "id": "wood-1",
+      "name": "紅檜",
+      "category": "針葉樹",
+      "coverImage": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E7%B4%85%E6%AA%9C/01_%E7%B4%85%E6%AA%9C.jpg",
+      "coverRelativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/紅檜/01_紅檜.jpg",
+      "imageCount": 3,
+      "images": [
+        {
+          "index": 1,
+          "filename": "01_紅檜.jpg",
+          "label": "#01 紅檜",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/紅檜/01_紅檜.jpg",
+          "url": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E7%B4%85%E6%AA%9C/01_%E7%B4%85%E6%AA%9C.jpg"
+        },
+        {
+          "index": 2,
+          "filename": "02_紅檜.jpg",
+          "label": "#02 紅檜",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/紅檜/02_紅檜.jpg",
+          "url": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E7%B4%85%E6%AA%9C/02_%E7%B4%85%E6%AA%9C.jpg"
+        },
+        {
+          "index": 3,
+          "filename": "03_紅檜.jpg",
+          "label": "#03 紅檜",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/紅檜/03_紅檜.jpg",
+          "url": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E7%B4%85%E6%AA%9C/03_%E7%B4%85%E6%AA%9C.jpg"
+        }
+      ]
+    },
+    {
+      "id": "wood-34",
+      "name": "臺灣二葉松",
+      "category": "針葉樹",
+      "coverImage": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E8%87%BA%E7%81%A3%E4%BA%8C%E8%91%89%E6%9D%BE/01_%E8%87%BA%E7%81%A3%E4%BA%8C%E8%91%89%E6%9D%BE.jpg",
+      "coverRelativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/臺灣二葉松/01_臺灣二葉松.jpg",
+      "imageCount": 3,
+      "images": [
+        {
+          "index": 1,
+          "filename": "01_臺灣二葉松.jpg",
+          "label": "#01 臺灣二葉松",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/臺灣二葉松/01_臺灣二葉松.jpg",
+          "url": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E8%87%BA%E7%81%A3%E4%BA%8C%E8%91%89%E6%9D%BE/01_%E8%87%BA%E7%81%A3%E4%BA%8C%E8%91%89%E6%9D%BE.jpg"
+        },
+        {
+          "index": 2,
+          "filename": "02_臺灣二葉松.jpg",
+          "label": "#02 臺灣二葉松",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/臺灣二葉松/02_臺灣二葉松.jpg",
+          "url": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E8%87%BA%E7%81%A3%E4%BA%8C%E8%91%89%E6%9D%BE/02_%E8%87%BA%E7%81%A3%E4%BA%8C%E8%91%89%E6%9D%BE.jpg"
+        },
+        {
+          "index": 3,
+          "filename": "03_臺灣二葉松.jpg",
+          "label": "#03 臺灣二葉松",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/臺灣二葉松/03_臺灣二葉松.jpg",
+          "url": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E8%87%BA%E7%81%A3%E4%BA%8C%E8%91%89%E6%9D%BE/03_%E8%87%BA%E7%81%A3%E4%BA%8C%E8%91%89%E6%9D%BE.jpg"
+        }
+      ]
+    },
+    {
+      "id": "wood-49",
+      "name": "臺灣五葉松",
+      "category": "針葉樹",
+      "coverImage": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E8%87%BA%E7%81%A3%E4%BA%94%E8%91%89%E6%9D%BE/01_%E8%87%BA%E7%81%A3%E4%BA%94%E8%91%89%E6%9D%BE.jpg",
+      "coverRelativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/臺灣五葉松/01_臺灣五葉松.jpg",
+      "imageCount": 3,
+      "images": [
+        {
+          "index": 1,
+          "filename": "01_臺灣五葉松.jpg",
+          "label": "#01 臺灣五葉松",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/臺灣五葉松/01_臺灣五葉松.jpg",
+          "url": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E8%87%BA%E7%81%A3%E4%BA%94%E8%91%89%E6%9D%BE/01_%E8%87%BA%E7%81%A3%E4%BA%94%E8%91%89%E6%9D%BE.jpg"
+        },
+        {
+          "index": 2,
+          "filename": "02_臺灣五葉松.png",
+          "label": "#02 臺灣五葉松",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/臺灣五葉松/02_臺灣五葉松.png",
+          "url": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E8%87%BA%E7%81%A3%E4%BA%94%E8%91%89%E6%9D%BE/02_%E8%87%BA%E7%81%A3%E4%BA%94%E8%91%89%E6%9D%BE.png"
+        },
+        {
+          "index": 3,
+          "filename": "03_臺灣五葉松.png",
+          "label": "#03 臺灣五葉松",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/臺灣五葉松/03_臺灣五葉松.png",
+          "url": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E8%87%BA%E7%81%A3%E4%BA%94%E8%91%89%E6%9D%BE/03_%E8%87%BA%E7%81%A3%E4%BA%94%E8%91%89%E6%9D%BE.png"
+        }
+      ]
+    },
+    {
+      "id": "wood-5",
+      "name": "臺灣杉",
+      "category": "針葉樹",
+      "coverImage": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E8%87%BA%E7%81%A3%E6%9D%89/01_%E8%87%BA%E7%81%A3%E6%9D%89.jpg",
+      "coverRelativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/臺灣杉/01_臺灣杉.jpg",
+      "imageCount": 4,
+      "images": [
+        {
+          "index": 1,
+          "filename": "01_臺灣杉.jpg",
+          "label": "#01 臺灣杉",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/臺灣杉/01_臺灣杉.jpg",
+          "url": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E8%87%BA%E7%81%A3%E6%9D%89/01_%E8%87%BA%E7%81%A3%E6%9D%89.jpg"
+        },
+        {
+          "index": 2,
+          "filename": "02_臺灣杉.jpg",
+          "label": "#02 臺灣杉",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/臺灣杉/02_臺灣杉.jpg",
+          "url": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E8%87%BA%E7%81%A3%E6%9D%89/02_%E8%87%BA%E7%81%A3%E6%9D%89.jpg"
+        },
+        {
+          "index": 3,
+          "filename": "03_臺灣杉.jpg",
+          "label": "#03 臺灣杉",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/臺灣杉/03_臺灣杉.jpg",
+          "url": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E8%87%BA%E7%81%A3%E6%9D%89/03_%E8%87%BA%E7%81%A3%E6%9D%89.jpg"
+        },
+        {
+          "index": 4,
+          "filename": "04_臺灣杉.jpg",
+          "label": "#04 臺灣杉",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/臺灣杉/04_臺灣杉.jpg",
+          "url": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E8%87%BA%E7%81%A3%E6%9D%89/04_%E8%87%BA%E7%81%A3%E6%9D%89.jpg"
+        }
+      ]
+    },
+    {
+      "id": "wood-3",
+      "name": "臺灣肖楠",
+      "category": "針葉樹",
+      "coverImage": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E8%87%BA%E7%81%A3%E8%82%96%E6%A5%A0/01_%E8%87%BA%E7%81%A3%E8%82%96%E6%A5%A0.jpg",
+      "coverRelativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/臺灣肖楠/01_臺灣肖楠.jpg",
+      "imageCount": 4,
+      "images": [
+        {
+          "index": 1,
+          "filename": "01_臺灣肖楠.jpg",
+          "label": "#01 臺灣肖楠",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/臺灣肖楠/01_臺灣肖楠.jpg",
+          "url": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E8%87%BA%E7%81%A3%E8%82%96%E6%A5%A0/01_%E8%87%BA%E7%81%A3%E8%82%96%E6%A5%A0.jpg"
+        },
+        {
+          "index": 2,
+          "filename": "02_臺灣肖楠.jpg",
+          "label": "#02 臺灣肖楠",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/臺灣肖楠/02_臺灣肖楠.jpg",
+          "url": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E8%87%BA%E7%81%A3%E8%82%96%E6%A5%A0/02_%E8%87%BA%E7%81%A3%E8%82%96%E6%A5%A0.jpg"
+        },
+        {
+          "index": 3,
+          "filename": "03_臺灣肖楠.jpg",
+          "label": "#03 臺灣肖楠",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/臺灣肖楠/03_臺灣肖楠.jpg",
+          "url": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E8%87%BA%E7%81%A3%E8%82%96%E6%A5%A0/03_%E8%87%BA%E7%81%A3%E8%82%96%E6%A5%A0.jpg"
+        },
+        {
+          "index": 4,
+          "filename": "04_臺灣肖楠.jpg",
+          "label": "#04 臺灣肖楠",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/臺灣肖楠/04_臺灣肖楠.jpg",
+          "url": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E8%87%BA%E7%81%A3%E8%82%96%E6%A5%A0/04_%E8%87%BA%E7%81%A3%E8%82%96%E6%A5%A0.jpg"
+        }
+      ]
+    },
+    {
+      "id": "wood-2",
+      "name": "臺灣扁柏",
+      "category": "針葉樹",
+      "coverImage": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E8%87%BA%E7%81%A3%E6%89%81%E6%9F%8F/01_%E8%87%BA%E7%81%A3%E6%89%81%E6%9F%8F.png",
+      "coverRelativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/臺灣扁柏/01_臺灣扁柏.png",
+      "imageCount": 3,
+      "images": [
+        {
+          "index": 1,
+          "filename": "01_臺灣扁柏.png",
+          "label": "#01 臺灣扁柏",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/臺灣扁柏/01_臺灣扁柏.png",
+          "url": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E8%87%BA%E7%81%A3%E6%89%81%E6%9F%8F/01_%E8%87%BA%E7%81%A3%E6%89%81%E6%9F%8F.png"
+        },
+        {
+          "index": 2,
+          "filename": "02_臺灣扁柏.png",
+          "label": "#02 臺灣扁柏",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/臺灣扁柏/02_臺灣扁柏.png",
+          "url": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E8%87%BA%E7%81%A3%E6%89%81%E6%9F%8F/02_%E8%87%BA%E7%81%A3%E6%89%81%E6%9F%8F.png"
+        },
+        {
+          "index": 3,
+          "filename": "03_臺灣扁柏.jpg",
+          "label": "#03 臺灣扁柏",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/臺灣扁柏/03_臺灣扁柏.jpg",
+          "url": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E8%87%BA%E7%81%A3%E6%89%81%E6%9F%8F/03_%E8%87%BA%E7%81%A3%E6%89%81%E6%9F%8F.jpg"
+        }
+      ]
+    },
+    {
+      "id": "wood-36",
+      "name": "臺灣鐵杉",
+      "category": "針葉樹",
+      "coverImage": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E8%87%BA%E7%81%A3%E9%90%B5%E6%9D%89/01_%E8%87%BA%E7%81%A3%E9%90%B5%E6%9D%89.png",
+      "coverRelativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/臺灣鐵杉/01_臺灣鐵杉.png",
+      "imageCount": 3,
+      "images": [
+        {
+          "index": 1,
+          "filename": "01_臺灣鐵杉.png",
+          "label": "#01 臺灣鐵杉",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/臺灣鐵杉/01_臺灣鐵杉.png",
+          "url": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E8%87%BA%E7%81%A3%E9%90%B5%E6%9D%89/01_%E8%87%BA%E7%81%A3%E9%90%B5%E6%9D%89.png"
+        },
+        {
+          "index": 2,
+          "filename": "02_臺灣鐵杉.png",
+          "label": "#02 臺灣鐵杉",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/臺灣鐵杉/02_臺灣鐵杉.png",
+          "url": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E8%87%BA%E7%81%A3%E9%90%B5%E6%9D%89/02_%E8%87%BA%E7%81%A3%E9%90%B5%E6%9D%89.png"
+        },
+        {
+          "index": 3,
+          "filename": "03_臺灣鐵杉.png",
+          "label": "#03 臺灣鐵杉",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/臺灣鐵杉/03_臺灣鐵杉.png",
+          "url": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E8%87%BA%E7%81%A3%E9%90%B5%E6%9D%89/03_%E8%87%BA%E7%81%A3%E9%90%B5%E6%9D%89.png"
+        }
+      ]
+    },
+    {
+      "id": "wood-4",
+      "name": "巒大杉",
+      "category": "針葉樹",
+      "coverImage": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E5%B7%92%E5%A4%A7%E6%9D%89/01_%E5%B7%92%E5%A4%A7%E6%9D%89.jpg",
+      "coverRelativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/巒大杉/01_巒大杉.jpg",
+      "imageCount": 3,
+      "images": [
+        {
+          "index": 1,
+          "filename": "01_巒大杉.jpg",
+          "label": "#01 巒大杉",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/巒大杉/01_巒大杉.jpg",
+          "url": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E5%B7%92%E5%A4%A7%E6%9D%89/01_%E5%B7%92%E5%A4%A7%E6%9D%89.jpg"
+        },
+        {
+          "index": 2,
+          "filename": "02_巒大杉.jpg",
+          "label": "#02 巒大杉",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/巒大杉/02_巒大杉.jpg",
+          "url": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E5%B7%92%E5%A4%A7%E6%9D%89/02_%E5%B7%92%E5%A4%A7%E6%9D%89.jpg"
+        },
+        {
+          "index": 3,
+          "filename": "03_巒大杉.jpg",
+          "label": "#03 巒大杉",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/針葉樹/巒大杉/03_巒大杉.jpg",
+          "url": "./wood-gallery/%E9%87%9D%E8%91%89%E6%A8%B9/%E5%B7%92%E5%A4%A7%E6%9D%89/03_%E5%B7%92%E5%A4%A7%E6%9D%89.jpg"
+        }
+      ]
+    },
+    {
+      "id": "wood-14",
+      "name": "大葉桃花心木",
+      "category": "闊葉樹",
+      "coverImage": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E5%A4%A7%E8%91%89%E6%A1%83%E8%8A%B1%E5%BF%83%E6%9C%A8/01_%E5%A4%A7%E8%91%89%E6%A1%83%E8%8A%B1%E5%BF%83%E6%9C%A8.jpg",
+      "coverRelativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/大葉桃花心木/01_大葉桃花心木.jpg",
+      "imageCount": 4,
+      "images": [
+        {
+          "index": 1,
+          "filename": "01_大葉桃花心木.jpg",
+          "label": "#01 大葉桃花心木",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/大葉桃花心木/01_大葉桃花心木.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E5%A4%A7%E8%91%89%E6%A1%83%E8%8A%B1%E5%BF%83%E6%9C%A8/01_%E5%A4%A7%E8%91%89%E6%A1%83%E8%8A%B1%E5%BF%83%E6%9C%A8.jpg"
+        },
+        {
+          "index": 2,
+          "filename": "02_大葉桃花心木.jpg",
+          "label": "#02 大葉桃花心木",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/大葉桃花心木/02_大葉桃花心木.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E5%A4%A7%E8%91%89%E6%A1%83%E8%8A%B1%E5%BF%83%E6%9C%A8/02_%E5%A4%A7%E8%91%89%E6%A1%83%E8%8A%B1%E5%BF%83%E6%9C%A8.jpg"
+        },
+        {
+          "index": 3,
+          "filename": "03_大葉桃花心木.jpg",
+          "label": "#03 大葉桃花心木",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/大葉桃花心木/03_大葉桃花心木.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E5%A4%A7%E8%91%89%E6%A1%83%E8%8A%B1%E5%BF%83%E6%9C%A8/03_%E5%A4%A7%E8%91%89%E6%A1%83%E8%8A%B1%E5%BF%83%E6%9C%A8.jpg"
+        },
+        {
+          "index": 4,
+          "filename": "04_大葉桃花心木.jpg",
+          "label": "#04 大葉桃花心木",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/大葉桃花心木/04_大葉桃花心木.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E5%A4%A7%E8%91%89%E6%A1%83%E8%8A%B1%E5%BF%83%E6%9C%A8/04_%E5%A4%A7%E8%91%89%E6%A1%83%E8%8A%B1%E5%BF%83%E6%9C%A8.jpg"
+        }
+      ]
+    },
+    {
+      "id": "wood-66",
+      "name": "小葉桃花心木",
+      "category": "闊葉樹",
+      "coverImage": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E5%B0%8F%E8%91%89%E6%A1%83%E8%8A%B1%E5%BF%83%E6%9C%A8/01_%E5%B0%8F%E8%91%89%E6%A1%83%E8%8A%B1%E5%BF%83%E6%9C%A8.jpg",
+      "coverRelativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/小葉桃花心木/01_小葉桃花心木.jpg",
+      "imageCount": 4,
+      "images": [
+        {
+          "index": 1,
+          "filename": "01_小葉桃花心木.jpg",
+          "label": "#01 小葉桃花心木",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/小葉桃花心木/01_小葉桃花心木.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E5%B0%8F%E8%91%89%E6%A1%83%E8%8A%B1%E5%BF%83%E6%9C%A8/01_%E5%B0%8F%E8%91%89%E6%A1%83%E8%8A%B1%E5%BF%83%E6%9C%A8.jpg"
+        },
+        {
+          "index": 2,
+          "filename": "02_小葉桃花心木.jpg",
+          "label": "#02 小葉桃花心木",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/小葉桃花心木/02_小葉桃花心木.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E5%B0%8F%E8%91%89%E6%A1%83%E8%8A%B1%E5%BF%83%E6%9C%A8/02_%E5%B0%8F%E8%91%89%E6%A1%83%E8%8A%B1%E5%BF%83%E6%9C%A8.jpg"
+        },
+        {
+          "index": 3,
+          "filename": "03_小葉桃花心木.jpg",
+          "label": "#03 小葉桃花心木",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/小葉桃花心木/03_小葉桃花心木.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E5%B0%8F%E8%91%89%E6%A1%83%E8%8A%B1%E5%BF%83%E6%9C%A8/03_%E5%B0%8F%E8%91%89%E6%A1%83%E8%8A%B1%E5%BF%83%E6%9C%A8.jpg"
+        },
+        {
+          "index": 4,
+          "filename": "04_小葉桃花心木.jpg",
+          "label": "#04 小葉桃花心木",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/小葉桃花心木/04_小葉桃花心木.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E5%B0%8F%E8%91%89%E6%A1%83%E8%8A%B1%E5%BF%83%E6%9C%A8/04_%E5%B0%8F%E8%91%89%E6%A1%83%E8%8A%B1%E5%BF%83%E6%9C%A8.jpg"
+        }
+      ]
+    },
+    {
+      "id": "wood-61",
+      "name": "山黃麻",
+      "category": "闊葉樹",
+      "coverImage": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E5%B1%B1%E9%BB%83%E9%BA%BB/01_%E5%B1%B1%E9%BB%83%E9%BA%BB.jpg",
+      "coverRelativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/山黃麻/01_山黃麻.jpg",
+      "imageCount": 5,
+      "images": [
+        {
+          "index": 1,
+          "filename": "01_山黃麻.jpg",
+          "label": "#01 山黃麻",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/山黃麻/01_山黃麻.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E5%B1%B1%E9%BB%83%E9%BA%BB/01_%E5%B1%B1%E9%BB%83%E9%BA%BB.jpg"
+        },
+        {
+          "index": 2,
+          "filename": "02_山黃麻.jpg",
+          "label": "#02 山黃麻",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/山黃麻/02_山黃麻.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E5%B1%B1%E9%BB%83%E9%BA%BB/02_%E5%B1%B1%E9%BB%83%E9%BA%BB.jpg"
+        },
+        {
+          "index": 3,
+          "filename": "03_山黃麻.jpg",
+          "label": "#03 山黃麻",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/山黃麻/03_山黃麻.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E5%B1%B1%E9%BB%83%E9%BA%BB/03_%E5%B1%B1%E9%BB%83%E9%BA%BB.jpg"
+        },
+        {
+          "index": 4,
+          "filename": "04_山黃麻.jpg",
+          "label": "#04 山黃麻",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/山黃麻/04_山黃麻.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E5%B1%B1%E9%BB%83%E9%BA%BB/04_%E5%B1%B1%E9%BB%83%E9%BA%BB.jpg"
+        },
+        {
+          "index": 5,
+          "filename": "05_山黃麻.jpg",
+          "label": "#05 山黃麻",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/山黃麻/05_山黃麻.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E5%B1%B1%E9%BB%83%E9%BA%BB/05_%E5%B1%B1%E9%BB%83%E9%BA%BB.jpg"
+        }
+      ]
+    },
+    {
+      "id": "wood-63",
+      "name": "毛柿",
+      "category": "闊葉樹",
+      "coverImage": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E6%AF%9B%E6%9F%BF/01_%E6%AF%9B%E6%9F%BF.jpg",
+      "coverRelativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/毛柿/01_毛柿.jpg",
+      "imageCount": 4,
+      "images": [
+        {
+          "index": 1,
+          "filename": "01_毛柿.jpg",
+          "label": "#01 毛柿",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/毛柿/01_毛柿.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E6%AF%9B%E6%9F%BF/01_%E6%AF%9B%E6%9F%BF.jpg"
+        },
+        {
+          "index": 2,
+          "filename": "02_毛柿.jpg",
+          "label": "#02 毛柿",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/毛柿/02_毛柿.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E6%AF%9B%E6%9F%BF/02_%E6%AF%9B%E6%9F%BF.jpg"
+        },
+        {
+          "index": 3,
+          "filename": "03_毛柿.jpg",
+          "label": "#03 毛柿",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/毛柿/03_毛柿.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E6%AF%9B%E6%9F%BF/03_%E6%AF%9B%E6%9F%BF.jpg"
+        },
+        {
+          "index": 4,
+          "filename": "04_毛柿.jpg",
+          "label": "#04 毛柿",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/毛柿/04_毛柿.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E6%AF%9B%E6%9F%BF/04_%E6%AF%9B%E6%9F%BF.jpg"
+        }
+      ]
+    },
+    {
+      "id": "wood-10",
+      "name": "牛樟",
+      "category": "闊葉樹",
+      "coverImage": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E7%89%9B%E6%A8%9F/01_%E7%89%9B%E6%A8%9F.png",
+      "coverRelativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/牛樟/01_牛樟.png",
+      "imageCount": 2,
+      "images": [
+        {
+          "index": 1,
+          "filename": "01_牛樟.png",
+          "label": "#01 牛樟",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/牛樟/01_牛樟.png",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E7%89%9B%E6%A8%9F/01_%E7%89%9B%E6%A8%9F.png"
+        },
+        {
+          "index": 2,
+          "filename": "02_牛樟.jpg",
+          "label": "#02 牛樟",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/牛樟/02_牛樟.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E7%89%9B%E6%A8%9F/02_%E7%89%9B%E6%A8%9F.jpg"
+        }
+      ]
+    },
+    {
+      "id": "wood-13",
+      "name": "光蠟樹",
+      "category": "闊葉樹",
+      "coverImage": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E5%85%89%E8%A0%9F%E6%A8%B9/01_%E5%85%89%E8%A0%9F%E6%A8%B9.jpg",
+      "coverRelativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/光蠟樹/01_光蠟樹.jpg",
+      "imageCount": 3,
+      "images": [
+        {
+          "index": 1,
+          "filename": "01_光蠟樹.jpg",
+          "label": "#01 光蠟樹",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/光蠟樹/01_光蠟樹.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E5%85%89%E8%A0%9F%E6%A8%B9/01_%E5%85%89%E8%A0%9F%E6%A8%B9.jpg"
+        },
+        {
+          "index": 2,
+          "filename": "02_光蠟樹.png",
+          "label": "#02 光蠟樹",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/光蠟樹/02_光蠟樹.png",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E5%85%89%E8%A0%9F%E6%A8%B9/02_%E5%85%89%E8%A0%9F%E6%A8%B9.png"
+        },
+        {
+          "index": 3,
+          "filename": "03_光蠟樹.jpg",
+          "label": "#03 光蠟樹",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/光蠟樹/03_光蠟樹.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E5%85%89%E8%A0%9F%E6%A8%B9/03_%E5%85%89%E8%A0%9F%E6%A8%B9.jpg"
+        }
+      ]
+    },
+    {
+      "id": "wood-67",
+      "name": "印度紫檀",
+      "category": "闊葉樹",
+      "coverImage": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E5%8D%B0%E5%BA%A6%E7%B4%AB%E6%AA%80/01_%E5%8D%B0%E5%BA%A6%E7%B4%AB%E6%AA%80.jpg",
+      "coverRelativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/印度紫檀/01_印度紫檀.jpg",
+      "imageCount": 4,
+      "images": [
+        {
+          "index": 1,
+          "filename": "01_印度紫檀.jpg",
+          "label": "#01 印度紫檀",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/印度紫檀/01_印度紫檀.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E5%8D%B0%E5%BA%A6%E7%B4%AB%E6%AA%80/01_%E5%8D%B0%E5%BA%A6%E7%B4%AB%E6%AA%80.jpg"
+        },
+        {
+          "index": 2,
+          "filename": "02_印度紫檀.jpg",
+          "label": "#02 印度紫檀",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/印度紫檀/02_印度紫檀.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E5%8D%B0%E5%BA%A6%E7%B4%AB%E6%AA%80/02_%E5%8D%B0%E5%BA%A6%E7%B4%AB%E6%AA%80.jpg"
+        },
+        {
+          "index": 3,
+          "filename": "03_印度紫檀.jpg",
+          "label": "#03 印度紫檀",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/印度紫檀/03_印度紫檀.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E5%8D%B0%E5%BA%A6%E7%B4%AB%E6%AA%80/03_%E5%8D%B0%E5%BA%A6%E7%B4%AB%E6%AA%80.jpg"
+        },
+        {
+          "index": 4,
+          "filename": "04_印度紫檀.jpg",
+          "label": "#04 印度紫檀",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/印度紫檀/04_印度紫檀.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E5%8D%B0%E5%BA%A6%E7%B4%AB%E6%AA%80/04_%E5%8D%B0%E5%BA%A6%E7%B4%AB%E6%AA%80.jpg"
+        }
+      ]
+    },
+    {
+      "id": "wood-59",
+      "name": "赤皮類",
+      "category": "闊葉樹",
+      "coverImage": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E8%B5%A4%E7%9A%AE%E9%A1%9E/01_%E8%B5%A4%E7%9A%AE%E9%A1%9E.jpg",
+      "coverRelativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/赤皮類/01_赤皮類.jpg",
+      "imageCount": 4,
+      "images": [
+        {
+          "index": 1,
+          "filename": "01_赤皮類.jpg",
+          "label": "#01 赤皮類",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/赤皮類/01_赤皮類.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E8%B5%A4%E7%9A%AE%E9%A1%9E/01_%E8%B5%A4%E7%9A%AE%E9%A1%9E.jpg"
+        },
+        {
+          "index": 2,
+          "filename": "02_赤皮類.jpg",
+          "label": "#02 赤皮類",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/赤皮類/02_赤皮類.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E8%B5%A4%E7%9A%AE%E9%A1%9E/02_%E8%B5%A4%E7%9A%AE%E9%A1%9E.jpg"
+        },
+        {
+          "index": 3,
+          "filename": "03_赤皮類.jpg",
+          "label": "#03 赤皮類",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/赤皮類/03_赤皮類.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E8%B5%A4%E7%9A%AE%E9%A1%9E/03_%E8%B5%A4%E7%9A%AE%E9%A1%9E.jpg"
+        },
+        {
+          "index": 4,
+          "filename": "04_赤皮類.jpg",
+          "label": "#04 赤皮類",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/赤皮類/04_赤皮類.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E8%B5%A4%E7%9A%AE%E9%A1%9E/04_%E8%B5%A4%E7%9A%AE%E9%A1%9E.jpg"
+        }
+      ]
+    },
+    {
+      "id": "wood-69",
+      "name": "青楓",
+      "category": "闊葉樹",
+      "coverImage": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E9%9D%92%E6%A5%93/01_%E9%9D%92%E6%A5%93.jpg",
+      "coverRelativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/青楓/01_青楓.jpg",
+      "imageCount": 7,
+      "images": [
+        {
+          "index": 1,
+          "filename": "01_青楓.jpg",
+          "label": "#01 青楓",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/青楓/01_青楓.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E9%9D%92%E6%A5%93/01_%E9%9D%92%E6%A5%93.jpg"
+        },
+        {
+          "index": 2,
+          "filename": "02_青楓.jpg",
+          "label": "#02 青楓",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/青楓/02_青楓.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E9%9D%92%E6%A5%93/02_%E9%9D%92%E6%A5%93.jpg"
+        },
+        {
+          "index": 3,
+          "filename": "03_青楓.jpg",
+          "label": "#03 青楓",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/青楓/03_青楓.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E9%9D%92%E6%A5%93/03_%E9%9D%92%E6%A5%93.jpg"
+        },
+        {
+          "index": 4,
+          "filename": "04_青楓.jpg",
+          "label": "#04 青楓",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/青楓/04_青楓.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E9%9D%92%E6%A5%93/04_%E9%9D%92%E6%A5%93.jpg"
+        },
+        {
+          "index": 5,
+          "filename": "05_青楓.jpg",
+          "label": "#05 青楓",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/青楓/05_青楓.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E9%9D%92%E6%A5%93/05_%E9%9D%92%E6%A5%93.jpg"
+        },
+        {
+          "index": 6,
+          "filename": "06_青楓.jpg",
+          "label": "#06 青楓",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/青楓/06_青楓.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E9%9D%92%E6%A5%93/06_%E9%9D%92%E6%A5%93.jpg"
+        },
+        {
+          "index": 7,
+          "filename": "07_青楓.jpg",
+          "label": "#07 青楓",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/青楓/07_青楓.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E9%9D%92%E6%A5%93/07_%E9%9D%92%E6%A5%93.jpg"
+        }
+      ]
+    },
+    {
+      "id": "wood-16",
+      "name": "柚木",
+      "category": "闊葉樹",
+      "coverImage": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E6%9F%9A%E6%9C%A8/01_%E6%9F%9A%E6%9C%A8.jpg",
+      "coverRelativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/柚木/01_柚木.jpg",
+      "imageCount": 2,
+      "images": [
+        {
+          "index": 1,
+          "filename": "01_柚木.jpg",
+          "label": "#01 柚木",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/柚木/01_柚木.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E6%9F%9A%E6%9C%A8/01_%E6%9F%9A%E6%9C%A8.jpg"
+        },
+        {
+          "index": 2,
+          "filename": "02_柚木.jpg",
+          "label": "#02 柚木",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/柚木/02_柚木.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E6%9F%9A%E6%9C%A8/02_%E6%9F%9A%E6%9C%A8.jpg"
+        }
+      ]
+    },
+    {
+      "id": "wood-12",
+      "name": "相思樹",
+      "category": "闊葉樹",
+      "coverImage": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E7%9B%B8%E6%80%9D%E6%A8%B9/01_%E7%9B%B8%E6%80%9D%E6%A8%B9.jpg",
+      "coverRelativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/相思樹/01_相思樹.jpg",
+      "imageCount": 4,
+      "images": [
+        {
+          "index": 1,
+          "filename": "01_相思樹.jpg",
+          "label": "#01 相思樹",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/相思樹/01_相思樹.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E7%9B%B8%E6%80%9D%E6%A8%B9/01_%E7%9B%B8%E6%80%9D%E6%A8%B9.jpg"
+        },
+        {
+          "index": 2,
+          "filename": "02_相思樹.jpg",
+          "label": "#02 相思樹",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/相思樹/02_相思樹.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E7%9B%B8%E6%80%9D%E6%A8%B9/02_%E7%9B%B8%E6%80%9D%E6%A8%B9.jpg"
+        },
+        {
+          "index": 3,
+          "filename": "03_相思樹.jpg",
+          "label": "#03 相思樹",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/相思樹/03_相思樹.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E7%9B%B8%E6%80%9D%E6%A8%B9/03_%E7%9B%B8%E6%80%9D%E6%A8%B9.jpg"
+        },
+        {
+          "index": 4,
+          "filename": "04_相思樹.jpg",
+          "label": "#04 相思樹",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/相思樹/04_相思樹.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E7%9B%B8%E6%80%9D%E6%A8%B9/04_%E7%9B%B8%E6%80%9D%E6%A8%B9.jpg"
+        }
+      ]
+    },
+    {
+      "id": "wood-53",
+      "name": "茄苳",
+      "category": "闊葉樹",
+      "coverImage": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E8%8C%84%E8%8B%B3/01_%E8%8C%84%E8%8B%B3.jpg",
+      "coverRelativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/茄苳/01_茄苳.jpg",
+      "imageCount": 5,
+      "images": [
+        {
+          "index": 1,
+          "filename": "01_茄苳.jpg",
+          "label": "#01 茄苳",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/茄苳/01_茄苳.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E8%8C%84%E8%8B%B3/01_%E8%8C%84%E8%8B%B3.jpg"
+        },
+        {
+          "index": 2,
+          "filename": "02_茄苳.jpg",
+          "label": "#02 茄苳",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/茄苳/02_茄苳.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E8%8C%84%E8%8B%B3/02_%E8%8C%84%E8%8B%B3.jpg"
+        },
+        {
+          "index": 3,
+          "filename": "03_茄苳.jpg",
+          "label": "#03 茄苳",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/茄苳/03_茄苳.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E8%8C%84%E8%8B%B3/03_%E8%8C%84%E8%8B%B3.jpg"
+        },
+        {
+          "index": 4,
+          "filename": "04_茄苳.jpg",
+          "label": "#04 茄苳",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/茄苳/04_茄苳.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E8%8C%84%E8%8B%B3/04_%E8%8C%84%E8%8B%B3.jpg"
+        },
+        {
+          "index": 5,
+          "filename": "05_茄苳.jpg",
+          "label": "#05 茄苳",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/茄苳/05_茄苳.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E8%8C%84%E8%8B%B3/05_%E8%8C%84%E8%8B%B3.jpg"
+        }
+      ]
+    },
+    {
+      "id": "wood-9",
+      "name": "烏心石",
+      "category": "闊葉樹",
+      "coverImage": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E7%83%8F%E5%BF%83%E7%9F%B3/01_%E7%83%8F%E5%BF%83%E7%9F%B3.jpg",
+      "coverRelativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/烏心石/01_烏心石.jpg",
+      "imageCount": 4,
+      "images": [
+        {
+          "index": 1,
+          "filename": "01_烏心石.jpg",
+          "label": "#01 烏心石",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/烏心石/01_烏心石.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E7%83%8F%E5%BF%83%E7%9F%B3/01_%E7%83%8F%E5%BF%83%E7%9F%B3.jpg"
+        },
+        {
+          "index": 2,
+          "filename": "02_烏心石.jpg",
+          "label": "#02 烏心石",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/烏心石/02_烏心石.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E7%83%8F%E5%BF%83%E7%9F%B3/02_%E7%83%8F%E5%BF%83%E7%9F%B3.jpg"
+        },
+        {
+          "index": 3,
+          "filename": "03_烏心石.png",
+          "label": "#03 烏心石",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/烏心石/03_烏心石.png",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E7%83%8F%E5%BF%83%E7%9F%B3/03_%E7%83%8F%E5%BF%83%E7%9F%B3.png"
+        },
+        {
+          "index": 4,
+          "filename": "04_烏心石.jpg",
+          "label": "#04 烏心石",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/烏心石/04_烏心石.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E7%83%8F%E5%BF%83%E7%9F%B3/04_%E7%83%8F%E5%BF%83%E7%9F%B3.jpg"
+        }
+      ]
+    },
+    {
+      "id": "wood-65",
+      "name": "無患子",
+      "category": "闊葉樹",
+      "coverImage": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E7%84%A1%E6%82%A3%E5%AD%90/01_%E7%84%A1%E6%82%A3%E5%AD%90.jpg",
+      "coverRelativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/無患子/01_無患子.jpg",
+      "imageCount": 4,
+      "images": [
+        {
+          "index": 1,
+          "filename": "01_無患子.jpg",
+          "label": "#01 無患子",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/無患子/01_無患子.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E7%84%A1%E6%82%A3%E5%AD%90/01_%E7%84%A1%E6%82%A3%E5%AD%90.jpg"
+        },
+        {
+          "index": 2,
+          "filename": "02_無患子.jpg",
+          "label": "#02 無患子",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/無患子/02_無患子.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E7%84%A1%E6%82%A3%E5%AD%90/02_%E7%84%A1%E6%82%A3%E5%AD%90.jpg"
+        },
+        {
+          "index": 3,
+          "filename": "03_無患子.jpg",
+          "label": "#03 無患子",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/無患子/03_無患子.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E7%84%A1%E6%82%A3%E5%AD%90/03_%E7%84%A1%E6%82%A3%E5%AD%90.jpg"
+        },
+        {
+          "index": 4,
+          "filename": "04_無患子.jpg",
+          "label": "#04 無患子",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/無患子/04_無患子.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E7%84%A1%E6%82%A3%E5%AD%90/04_%E7%84%A1%E6%82%A3%E5%AD%90.jpg"
+        }
+      ]
+    },
+    {
+      "id": "wood-64",
+      "name": "黃連木",
+      "category": "闊葉樹",
+      "coverImage": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E9%BB%83%E9%80%A3%E6%9C%A8/01_%E9%BB%83%E9%80%A3%E6%9C%A8.jpg",
+      "coverRelativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/黃連木/01_黃連木.jpg",
+      "imageCount": 6,
+      "images": [
+        {
+          "index": 1,
+          "filename": "01_黃連木.jpg",
+          "label": "#01 黃連木",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/黃連木/01_黃連木.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E9%BB%83%E9%80%A3%E6%9C%A8/01_%E9%BB%83%E9%80%A3%E6%9C%A8.jpg"
+        },
+        {
+          "index": 2,
+          "filename": "02_黃連木.jpg",
+          "label": "#02 黃連木",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/黃連木/02_黃連木.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E9%BB%83%E9%80%A3%E6%9C%A8/02_%E9%BB%83%E9%80%A3%E6%9C%A8.jpg"
+        },
+        {
+          "index": 3,
+          "filename": "03_黃連木.jpg",
+          "label": "#03 黃連木",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/黃連木/03_黃連木.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E9%BB%83%E9%80%A3%E6%9C%A8/03_%E9%BB%83%E9%80%A3%E6%9C%A8.jpg"
+        },
+        {
+          "index": 4,
+          "filename": "04_黃連木.jpg",
+          "label": "#04 黃連木",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/黃連木/04_黃連木.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E9%BB%83%E9%80%A3%E6%9C%A8/04_%E9%BB%83%E9%80%A3%E6%9C%A8.jpg"
+        },
+        {
+          "index": 5,
+          "filename": "05_黃連木.jpg",
+          "label": "#05 黃連木",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/黃連木/05_黃連木.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E9%BB%83%E9%80%A3%E6%9C%A8/05_%E9%BB%83%E9%80%A3%E6%9C%A8.jpg"
+        },
+        {
+          "index": 6,
+          "filename": "06_黃連木.jpg",
+          "label": "#06 黃連木",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/黃連木/06_黃連木.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E9%BB%83%E9%80%A3%E6%9C%A8/06_%E9%BB%83%E9%80%A3%E6%9C%A8.jpg"
+        }
+      ]
+    },
+    {
+      "id": "wood-35",
+      "name": "楝樹",
+      "category": "闊葉樹",
+      "coverImage": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E6%A5%9D%E6%A8%B9/01_%E6%A5%9D%E6%A8%B9.png",
+      "coverRelativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/楝樹/01_楝樹.png",
+      "imageCount": 3,
+      "images": [
+        {
+          "index": 1,
+          "filename": "01_楝樹.png",
+          "label": "#01 楝樹",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/楝樹/01_楝樹.png",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E6%A5%9D%E6%A8%B9/01_%E6%A5%9D%E6%A8%B9.png"
+        },
+        {
+          "index": 2,
+          "filename": "02_楝樹.png",
+          "label": "#02 楝樹",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/楝樹/02_楝樹.png",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E6%A5%9D%E6%A8%B9/02_%E6%A5%9D%E6%A8%B9.png"
+        },
+        {
+          "index": 3,
+          "filename": "03_楝樹.jpg",
+          "label": "#03 楝樹",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/楝樹/03_楝樹.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E6%A5%9D%E6%A8%B9/03_%E6%A5%9D%E6%A8%B9.jpg"
+        }
+      ]
+    },
+    {
+      "id": "wood-57",
+      "name": "楠木類",
+      "category": "闊葉樹",
+      "coverImage": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E6%A5%A0%E6%9C%A8%E9%A1%9E/01_%E6%A5%A0%E6%9C%A8%E9%A1%9E.jpg",
+      "coverRelativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/楠木類/01_楠木類.jpg",
+      "imageCount": 17,
+      "images": [
+        {
+          "index": 1,
+          "filename": "01_楠木類.jpg",
+          "label": "#01 楠木類",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/楠木類/01_楠木類.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E6%A5%A0%E6%9C%A8%E9%A1%9E/01_%E6%A5%A0%E6%9C%A8%E9%A1%9E.jpg"
+        },
+        {
+          "index": 2,
+          "filename": "02_楠木類.jpg",
+          "label": "#02 楠木類",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/楠木類/02_楠木類.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E6%A5%A0%E6%9C%A8%E9%A1%9E/02_%E6%A5%A0%E6%9C%A8%E9%A1%9E.jpg"
+        },
+        {
+          "index": 3,
+          "filename": "03_楠木類.jpg",
+          "label": "#03 楠木類",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/楠木類/03_楠木類.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E6%A5%A0%E6%9C%A8%E9%A1%9E/03_%E6%A5%A0%E6%9C%A8%E9%A1%9E.jpg"
+        },
+        {
+          "index": 4,
+          "filename": "04_楠木類.jpg",
+          "label": "#04 楠木類",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/楠木類/04_楠木類.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E6%A5%A0%E6%9C%A8%E9%A1%9E/04_%E6%A5%A0%E6%9C%A8%E9%A1%9E.jpg"
+        },
+        {
+          "index": 5,
+          "filename": "05_楠木類.jpg",
+          "label": "#05 楠木類",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/楠木類/05_楠木類.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E6%A5%A0%E6%9C%A8%E9%A1%9E/05_%E6%A5%A0%E6%9C%A8%E9%A1%9E.jpg"
+        },
+        {
+          "index": 6,
+          "filename": "06_楠木類.jpg",
+          "label": "#06 楠木類",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/楠木類/06_楠木類.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E6%A5%A0%E6%9C%A8%E9%A1%9E/06_%E6%A5%A0%E6%9C%A8%E9%A1%9E.jpg"
+        },
+        {
+          "index": 7,
+          "filename": "07_楠木類.jpg",
+          "label": "#07 楠木類",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/楠木類/07_楠木類.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E6%A5%A0%E6%9C%A8%E9%A1%9E/07_%E6%A5%A0%E6%9C%A8%E9%A1%9E.jpg"
+        },
+        {
+          "index": 8,
+          "filename": "08_楠木類.jpg",
+          "label": "#08 楠木類",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/楠木類/08_楠木類.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E6%A5%A0%E6%9C%A8%E9%A1%9E/08_%E6%A5%A0%E6%9C%A8%E9%A1%9E.jpg"
+        },
+        {
+          "index": 9,
+          "filename": "09_楠木類.jpg",
+          "label": "#09 楠木類",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/楠木類/09_楠木類.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E6%A5%A0%E6%9C%A8%E9%A1%9E/09_%E6%A5%A0%E6%9C%A8%E9%A1%9E.jpg"
+        },
+        {
+          "index": 10,
+          "filename": "10_楠木類.jpg",
+          "label": "#10 楠木類",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/楠木類/10_楠木類.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E6%A5%A0%E6%9C%A8%E9%A1%9E/10_%E6%A5%A0%E6%9C%A8%E9%A1%9E.jpg"
+        },
+        {
+          "index": 11,
+          "filename": "11_楠木類.jpg",
+          "label": "#11 楠木類",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/楠木類/11_楠木類.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E6%A5%A0%E6%9C%A8%E9%A1%9E/11_%E6%A5%A0%E6%9C%A8%E9%A1%9E.jpg"
+        },
+        {
+          "index": 12,
+          "filename": "12_楠木類.jpg",
+          "label": "#12 楠木類",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/楠木類/12_楠木類.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E6%A5%A0%E6%9C%A8%E9%A1%9E/12_%E6%A5%A0%E6%9C%A8%E9%A1%9E.jpg"
+        },
+        {
+          "index": 13,
+          "filename": "13_楠木類.jpg",
+          "label": "#13 楠木類",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/楠木類/13_楠木類.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E6%A5%A0%E6%9C%A8%E9%A1%9E/13_%E6%A5%A0%E6%9C%A8%E9%A1%9E.jpg"
+        },
+        {
+          "index": 14,
+          "filename": "14_楠木類.jpg",
+          "label": "#14 楠木類",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/楠木類/14_楠木類.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E6%A5%A0%E6%9C%A8%E9%A1%9E/14_%E6%A5%A0%E6%9C%A8%E9%A1%9E.jpg"
+        },
+        {
+          "index": 15,
+          "filename": "15_楠木類.jpg",
+          "label": "#15 楠木類",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/楠木類/15_楠木類.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E6%A5%A0%E6%9C%A8%E9%A1%9E/15_%E6%A5%A0%E6%9C%A8%E9%A1%9E.jpg"
+        },
+        {
+          "index": 16,
+          "filename": "16_楠木類.jpg",
+          "label": "#16 楠木類",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/楠木類/16_楠木類.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E6%A5%A0%E6%9C%A8%E9%A1%9E/16_%E6%A5%A0%E6%9C%A8%E9%A1%9E.jpg"
+        },
+        {
+          "index": 17,
+          "filename": "17_楠木類.jpg",
+          "label": "#17 楠木類",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/楠木類/17_楠木類.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E6%A5%A0%E6%9C%A8%E9%A1%9E/17_%E6%A5%A0%E6%9C%A8%E9%A1%9E.jpg"
+        }
+      ]
+    },
+    {
+      "id": "wood-70",
+      "name": "榔榆",
+      "category": "闊葉樹",
+      "coverImage": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E6%A6%94%E6%A6%86/01_%E6%A6%94%E6%A6%86.jpg",
+      "coverRelativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/榔榆/01_榔榆.jpg",
+      "imageCount": 4,
+      "images": [
+        {
+          "index": 1,
+          "filename": "01_榔榆.jpg",
+          "label": "#01 榔榆",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/榔榆/01_榔榆.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E6%A6%94%E6%A6%86/01_%E6%A6%94%E6%A6%86.jpg"
+        },
+        {
+          "index": 2,
+          "filename": "02_榔榆.jpg",
+          "label": "#02 榔榆",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/榔榆/02_榔榆.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E6%A6%94%E6%A6%86/02_%E6%A6%94%E6%A6%86.jpg"
+        },
+        {
+          "index": 3,
+          "filename": "03_榔榆.jpg",
+          "label": "#03 榔榆",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/榔榆/03_榔榆.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E6%A6%94%E6%A6%86/03_%E6%A6%94%E6%A6%86.jpg"
+        },
+        {
+          "index": 4,
+          "filename": "04_榔榆.jpg",
+          "label": "#04 榔榆",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/榔榆/04_榔榆.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E6%A6%94%E6%A6%86/04_%E6%A6%94%E6%A6%86.jpg"
+        }
+      ]
+    },
+    {
+      "id": "wood-15",
+      "name": "臺灣泡桐",
+      "category": "闊葉樹",
+      "coverImage": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E8%87%BA%E7%81%A3%E6%B3%A1%E6%A1%90/01_%E8%87%BA%E7%81%A3%E6%B3%A1%E6%A1%90.jpg",
+      "coverRelativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/臺灣泡桐/01_臺灣泡桐.jpg",
+      "imageCount": 3,
+      "images": [
+        {
+          "index": 1,
+          "filename": "01_臺灣泡桐.jpg",
+          "label": "#01 臺灣泡桐",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/臺灣泡桐/01_臺灣泡桐.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E8%87%BA%E7%81%A3%E6%B3%A1%E6%A1%90/01_%E8%87%BA%E7%81%A3%E6%B3%A1%E6%A1%90.jpg"
+        },
+        {
+          "index": 2,
+          "filename": "02_臺灣泡桐.jpg",
+          "label": "#02 臺灣泡桐",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/臺灣泡桐/02_臺灣泡桐.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E8%87%BA%E7%81%A3%E6%B3%A1%E6%A1%90/02_%E8%87%BA%E7%81%A3%E6%B3%A1%E6%A1%90.jpg"
+        },
+        {
+          "index": 3,
+          "filename": "03_臺灣泡桐.jpg",
+          "label": "#03 臺灣泡桐",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/臺灣泡桐/03_臺灣泡桐.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E8%87%BA%E7%81%A3%E6%B3%A1%E6%A1%90/03_%E8%87%BA%E7%81%A3%E6%B3%A1%E6%A1%90.jpg"
+        }
+      ]
+    },
+    {
+      "id": "wood-58",
+      "name": "臺灣檫樹",
+      "category": "闊葉樹",
+      "coverImage": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E8%87%BA%E7%81%A3%E6%AA%AB%E6%A8%B9/01_%E8%87%BA%E7%81%A3%E6%AA%AB%E6%A8%B9.jpg",
+      "coverRelativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/臺灣檫樹/01_臺灣檫樹.jpg",
+      "imageCount": 5,
+      "images": [
+        {
+          "index": 1,
+          "filename": "01_臺灣檫樹.jpg",
+          "label": "#01 臺灣檫樹",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/臺灣檫樹/01_臺灣檫樹.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E8%87%BA%E7%81%A3%E6%AA%AB%E6%A8%B9/01_%E8%87%BA%E7%81%A3%E6%AA%AB%E6%A8%B9.jpg"
+        },
+        {
+          "index": 2,
+          "filename": "02_臺灣檫樹.jpg",
+          "label": "#02 臺灣檫樹",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/臺灣檫樹/02_臺灣檫樹.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E8%87%BA%E7%81%A3%E6%AA%AB%E6%A8%B9/02_%E8%87%BA%E7%81%A3%E6%AA%AB%E6%A8%B9.jpg"
+        },
+        {
+          "index": 3,
+          "filename": "03_臺灣檫樹.jpg",
+          "label": "#03 臺灣檫樹",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/臺灣檫樹/03_臺灣檫樹.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E8%87%BA%E7%81%A3%E6%AA%AB%E6%A8%B9/03_%E8%87%BA%E7%81%A3%E6%AA%AB%E6%A8%B9.jpg"
+        },
+        {
+          "index": 4,
+          "filename": "04_臺灣檫樹.jpg",
+          "label": "#04 臺灣檫樹",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/臺灣檫樹/04_臺灣檫樹.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E8%87%BA%E7%81%A3%E6%AA%AB%E6%A8%B9/04_%E8%87%BA%E7%81%A3%E6%AA%AB%E6%A8%B9.jpg"
+        },
+        {
+          "index": 5,
+          "filename": "05_臺灣檫樹.jpg",
+          "label": "#05 臺灣檫樹",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/臺灣檫樹/05_臺灣檫樹.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E8%87%BA%E7%81%A3%E6%AA%AB%E6%A8%B9/05_%E8%87%BA%E7%81%A3%E6%AA%AB%E6%A8%B9.jpg"
+        }
+      ]
+    },
+    {
+      "id": "wood-11",
+      "name": "樟樹",
+      "category": "闊葉樹",
+      "coverImage": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E6%A8%9F%E6%A8%B9/01_%E6%A8%9F%E6%A8%B9.jpg",
+      "coverRelativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/樟樹/01_樟樹.jpg",
+      "imageCount": 3,
+      "images": [
+        {
+          "index": 1,
+          "filename": "01_樟樹.jpg",
+          "label": "#01 樟樹",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/樟樹/01_樟樹.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E6%A8%9F%E6%A8%B9/01_%E6%A8%9F%E6%A8%B9.jpg"
+        },
+        {
+          "index": 2,
+          "filename": "02_樟樹.jpg",
+          "label": "#02 樟樹",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/樟樹/02_樟樹.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E6%A8%9F%E6%A8%B9/02_%E6%A8%9F%E6%A8%B9.jpg"
+        },
+        {
+          "index": 3,
+          "filename": "03_樟樹.jpg",
+          "label": "#03 樟樹",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/樟樹/03_樟樹.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E6%A8%9F%E6%A8%B9/03_%E6%A8%9F%E6%A8%B9.jpg"
+        }
+      ]
+    },
+    {
+      "id": "wood-8",
+      "name": "櫸木",
+      "category": "闊葉樹",
+      "coverImage": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E6%AB%B8%E6%9C%A8/01_%E6%AB%B8%E6%9C%A8.jpg",
+      "coverRelativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/櫸木/01_櫸木.jpg",
+      "imageCount": 3,
+      "images": [
+        {
+          "index": 1,
+          "filename": "01_櫸木.jpg",
+          "label": "#01 櫸木",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/櫸木/01_櫸木.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E6%AB%B8%E6%9C%A8/01_%E6%AB%B8%E6%9C%A8.jpg"
+        },
+        {
+          "index": 2,
+          "filename": "02_櫸木.jpg",
+          "label": "#02 櫸木",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/櫸木/02_櫸木.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E6%AB%B8%E6%9C%A8/02_%E6%AB%B8%E6%9C%A8.jpg"
+        },
+        {
+          "index": 3,
+          "filename": "03_櫸木.jpg",
+          "label": "#03 櫸木",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/櫸木/03_櫸木.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E6%AB%B8%E6%9C%A8/03_%E6%AB%B8%E6%9C%A8.jpg"
+        }
+      ]
+    },
+    {
+      "id": "wood-62",
+      "name": "鐵刀木",
+      "category": "闊葉樹",
+      "coverImage": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E9%90%B5%E5%88%80%E6%9C%A8/01_%E9%90%B5%E5%88%80%E6%9C%A8.jpg",
+      "coverRelativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/鐵刀木/01_鐵刀木.jpg",
+      "imageCount": 7,
+      "images": [
+        {
+          "index": 1,
+          "filename": "01_鐵刀木.jpg",
+          "label": "#01 鐵刀木",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/鐵刀木/01_鐵刀木.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E9%90%B5%E5%88%80%E6%9C%A8/01_%E9%90%B5%E5%88%80%E6%9C%A8.jpg"
+        },
+        {
+          "index": 2,
+          "filename": "02_鐵刀木.jpg",
+          "label": "#02 鐵刀木",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/鐵刀木/02_鐵刀木.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E9%90%B5%E5%88%80%E6%9C%A8/02_%E9%90%B5%E5%88%80%E6%9C%A8.jpg"
+        },
+        {
+          "index": 3,
+          "filename": "03_鐵刀木.jpg",
+          "label": "#03 鐵刀木",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/鐵刀木/03_鐵刀木.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E9%90%B5%E5%88%80%E6%9C%A8/03_%E9%90%B5%E5%88%80%E6%9C%A8.jpg"
+        },
+        {
+          "index": 4,
+          "filename": "04_鐵刀木.jpg",
+          "label": "#04 鐵刀木",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/鐵刀木/04_鐵刀木.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E9%90%B5%E5%88%80%E6%9C%A8/04_%E9%90%B5%E5%88%80%E6%9C%A8.jpg"
+        },
+        {
+          "index": 5,
+          "filename": "05_鐵刀木.jpg",
+          "label": "#05 鐵刀木",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/鐵刀木/05_鐵刀木.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E9%90%B5%E5%88%80%E6%9C%A8/05_%E9%90%B5%E5%88%80%E6%9C%A8.jpg"
+        },
+        {
+          "index": 6,
+          "filename": "06_鐵刀木.jpg",
+          "label": "#06 鐵刀木",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/鐵刀木/06_鐵刀木.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E9%90%B5%E5%88%80%E6%9C%A8/06_%E9%90%B5%E5%88%80%E6%9C%A8.jpg"
+        },
+        {
+          "index": 7,
+          "filename": "07_鐵刀木.jpg",
+          "label": "#07 鐵刀木",
+          "relativePath": "國家林產技術平臺_國產材全附圖圖庫/闊葉樹/鐵刀木/07_鐵刀木.jpg",
+          "url": "./wood-gallery/%E9%97%8A%E8%91%89%E6%A8%B9/%E9%90%B5%E5%88%80%E6%9C%A8/07_%E9%90%B5%E5%88%80%E6%9C%A8.jpg"
+        }
+      ]
+    }
+  ]
+}
