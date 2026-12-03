@@ -4,6 +4,8 @@ import {
   Columns2,
   Layers,
   TreePine,
+  Compass,
+  ArrowUpRight,
 } from 'lucide-react';
 import {
   ARCHIVE_STATS,
@@ -13,9 +15,11 @@ import {
   saveFlashcardProgress,
   saveUserNote,
 } from './utils/woodData';
+import siteLinks from './data/site-links.json';
 import AtlasView from './components/AtlasView';
 import CompareView from './components/CompareView';
 import FlashcardsView from './components/FlashcardsView';
+import AcademyBanner from './components/AcademyBanner';
 
 const NAV_TABS = [
   { id: 'atlas', label: '實拍圖鑑', sub: 'Atlas', icon: Grid2x2 },
@@ -55,6 +59,16 @@ export default function App() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
+  const hasAcademyUrl =
+    typeof siteLinks.primaryUrl === 'string' &&
+    /^https?:\/\//i.test(siteLinks.primaryUrl.trim());
+
+  const scrollToAcademy = () => {
+    document
+      .getElementById('symbiosis-academy')
+      ?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  };
+
   return (
     <div className="archive-grid-bg min-h-screen bg-[#0B0C0E] text-[#F5F5F4]">
       {/* Sticky Minimal Documentary Header */}
@@ -76,35 +90,62 @@ export default function App() {
             </div>
           </div>
 
-          {/* Primary Module Navigation */}
-          <nav className="flex items-center gap-1 rounded-xl border border-white/10 bg-[#14161A] p-1">
-            {NAV_TABS.map((tab) => {
-              const Icon = tab.icon;
-              const isActive = activeTab === tab.id;
-              return (
-                <button
-                  key={tab.id}
-                  type="button"
-                  onClick={() => setActiveTab(tab.id)}
-                  className={`flex items-center gap-2 rounded-lg px-3.5 py-2 text-xs font-medium transition ${
-                    isActive
-                      ? 'bg-[#C89B6E]/18 text-[#F5E4D0] ring-1 ring-[#C89B6E]/45'
-                      : 'text-[#A8A29E] hover:bg-white/[0.04] hover:text-[#F5F5F4]'
-                  }`}
-                >
-                  <Icon
-                    className={`h-3.5 w-3.5 ${
-                      isActive ? 'text-[#C89B6E]' : 'text-[#71717A]'
+          {/* Primary Module Navigation + Academy Shortcut */}
+          <div className="flex flex-wrap items-center gap-2.5">
+            <nav className="flex items-center gap-1 rounded-xl border border-white/10 bg-[#14161A] p-1">
+              {NAV_TABS.map((tab) => {
+                const Icon = tab.icon;
+                const isActive = activeTab === tab.id;
+                return (
+                  <button
+                    key={tab.id}
+                    type="button"
+                    onClick={() => setActiveTab(tab.id)}
+                    className={`flex items-center gap-2 rounded-lg px-3.5 py-2 text-xs font-medium transition ${
+                      isActive
+                        ? 'bg-[#C89B6E]/18 text-[#F5E4D0] ring-1 ring-[#C89B6E]/45'
+                        : 'text-[#A8A29E] hover:bg-white/[0.04] hover:text-[#F5F5F4]'
                     }`}
-                  />
-                  <span>{tab.label}</span>
-                  <span className="hidden font-mono text-[10px] opacity-60 sm:inline">
-                    {tab.sub}
-                  </span>
-                </button>
-              );
-            })}
-          </nav>
+                  >
+                    <Icon
+                      className={`h-3.5 w-3.5 ${
+                        isActive ? 'text-[#C89B6E]' : 'text-[#71717A]'
+                      }`}
+                    />
+                    <span>{tab.label}</span>
+                    <span className="hidden font-mono text-[10px] opacity-60 sm:inline">
+                      {tab.sub}
+                    </span>
+                  </button>
+                );
+              })}
+            </nav>
+
+            {hasAcademyUrl ? (
+              <a
+                href={siteLinks.primaryUrl.trim()}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 rounded-xl border border-[#C89B6E]/40 bg-[#14161A] px-3 py-2 text-xs font-medium text-[#EBD0B3] transition hover:border-[#C89B6E] hover:bg-[#C89B6E]/15"
+              >
+                <Compass className="h-3.5 w-3.5 text-[#C89B6E]" />
+                <span>{siteLinks.brandName}</span>
+                <ArrowUpRight className="h-3.5 w-3.5" />
+              </a>
+            ) : (
+              <button
+                type="button"
+                onClick={scrollToAcademy}
+                className="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-[#14161A] px-3 py-2 text-xs text-[#D6D3D1] transition hover:border-[#C89B6E]/45 hover:text-[#F5E4D0]"
+              >
+                <Compass className="h-3.5 w-3.5 text-[#C89B6E]" />
+                <span>{siteLinks.brandName}</span>
+                <span className="rounded bg-white/[0.06] px-1.5 py-0.5 font-mono text-[9px] text-[#A8A29E]">
+                  預備中
+                </span>
+              </button>
+            )}
+          </div>
         </div>
       </header>
 
@@ -138,11 +179,14 @@ export default function App() {
         )}
       </main>
 
+      {/* Symbiosis Academy Reserved Portal Section */}
+      <AcademyBanner />
+
       {/* Subtle Documentary Footer */}
-      <footer className="mt-10 border-t border-white/6 bg-[#090A0C]">
+      <footer className="mt-8 border-t border-white/6 bg-[#090A0C]">
         <div className="mx-auto flex max-w-[1520px] flex-col items-center justify-between gap-2 px-4 py-5 text-[11px] text-[#71717A] sm:flex-row sm:px-6">
           <div>
-            資料來源：{ARCHIVE_STATS.officialSource}（自動對應合併{' '}
+            {siteLinks.brandName} 延伸教材 · 資料來源：{ARCHIVE_STATS.officialSource}（自動對應合併{' '}
             <code className="font-mono text-[#A8A29E]">woods-official-data.json</code> +{' '}
             <code className="font-mono text-[#A8A29E]">woods-metadata.json</code>）
           </div>

@@ -1,0 +1,28 @@
+{
+  "_comment": "未來只要在此填入共生學堂的實際網址（https://...），網頁上的按鈕與卡片就會自動啟用為可點擊的外部連結。",
+  "brandName": "共生學堂",
+  "brandSub": "SYMBIOSIS ACADEMY",
+  "tagline": "結合臺灣國產材實物辨識、傳統與當代木藝創作的工藝學習基地。本圖鑑為學堂延伸自學資源，未來將同步串聯課程與教學專欄。",
+  "primaryUrl": "",
+  "primaryButtonLabel": "前往共生學堂官網",
+  "links": [
+    {
+      "id": "website",
+      "label": "共生學堂官網",
+      "description": "學堂理念、最新公告與教學資源總覽",
+      "url": ""
+    },
+    {
+      "id": "courses",
+      "label": "木藝與國產材課程",
+      "description": "實作工作坊、材性應用與學員課程報名",
+      "url": ""
+    },
+    {
+      "id": "articles",
+      "label": "工藝筆記與專欄",
+      "description": "木材辨識心法、刀具保養與創作紀錄",
+      "url": ""
+    }
+  ]
+}
